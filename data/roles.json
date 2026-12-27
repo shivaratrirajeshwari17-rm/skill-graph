@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "backend-engineer",
+    "title": "Backend Engineer",
+    "description": "Designs, builds, secures, and operates server-side APIs, data storage layers, background workflows, and reliable deployment pipelines.",
+    "interestTags": [
+      "apis",
+      "databases",
+      "distributed-systems",
+      "security",
+      "performance",
+      "cloud"
+    ],
+    "skills": [
+      {
+        "skillId": "rest-apis",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core responsibility for designing predictable, validated HTTP contracts and error envelopes."
+      },
+      {
+        "skillId": "sql",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Required for modeling schemas, writing joins/aggregations, and debugging query performance."
+      },
+      {
+        "skillId": "authentication",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Backend services own login, token lifecycle, session cookies, and access control."
+      },
+      {
+        "skillId": "automated-testing",
+        "requiredLevel": 2,
+        "weight": 3,
+        "rationale": "Unit and integration tests prevent regressions across API routes and business logic."
+      },
+      {
+        "skillId": "git",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Essential for collaborative branching, code reviews, and release history."
+      },
+      {
+        "skillId": "docker",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Standard packaging for reproducible local environments and cloud deployments."
+      },
+      {
+        "skillId": "web-security",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Prevents injection, CSRF, broken access control, and secret exposure."
+      },
+      {
+        "skillId": "linux",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Needed to troubleshoot server processes, permissions, and deployment logs."
+      },
+      {
+        "skillId": "caching",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Reduces database load and improves API tail latency under traffic."
+      },
+      {
+        "skillId": "mongodb",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Useful for document-shaped data and flexible nested schemas."
+      },
+      {
+        "skillId": "system-design",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Helps reason about scalability, queues, retries, and service boundaries."
+      },
+      {
+        "skillId": "ci-cd",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Automates linting, tests, and builds on every pull request."
+      },
+      {
+        "skillId": "observability",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Structured logs, request IDs, and health probes speed up incident triage."
+      },
+      {
+        "skillId": "graphql",
+        "requiredLevel": 1,
+        "weight": 1,
+        "rationale": "Optional alternative API paradigm for client-driven query shapes."
+      }
+    ],
+    "anyOfGroups": [
+      {
+        "id": "backend-runtime",
+        "label": "Primary Backend Language / Runtime",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Deep proficiency in at least one server-side language runtime is required.",
+        "options": [
+          {
+            "skillId": "nodejs",
+            "rationale": "Popular async JavaScript runtime for API services."
+          },
+          {
+            "skillId": "python",
+            "rationale": "Strong ecosystem for web APIs and ML-adjacent backends."
+          },
+          {
+            "skillId": "java",
+            "rationale": "Mature JVM platform for high-throughput enterprise backends."
+          },
+          {
+            "skillId": "go",
+            "rationale": "Fast compiled language suited to concurrent network services."
+          }
+        ]
+      },
+      {
+        "id": "backend-framework",
+        "label": "Backend Web Framework",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Production experience in at least one HTTP API framework streamlines routing and validation.",
+        "options": [
+          {
+            "skillId": "express",
+            "rationale": "Minimal Node.js middleware-based HTTP framework."
+          },
+          {
+            "skillId": "fastapi",
+            "rationale": "Typed Python API framework with automatic OpenAPI docs."
+          },
+          {
+            "skillId": "spring-boot",
+            "rationale": "Comprehensive Java framework for microservice APIs."
+          }
+        ]
+      },
+      {
+        "id": "relational-db",
+        "label": "Relational Database System",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Hands-on administration and indexing knowledge in at least one RDBMS.",
+        "options": [
+          {
+            "skillId": "postgresql",
+            "rationale": "Feature-rich open-source relational database."
+          },
+          {
+            "skillId": "mysql",
+            "rationale": "Widely adopted open-source relational database."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "frontend-engineer",
+    "title": "Frontend Engineer",
+    "description": "Builds responsive, accessible, testable, and performant browser user interfaces that integrate cleanly with backend APIs.",
+    "interestTags": [
+      "ui",
+      "ux",
+      "web",
+      "accessibility",
+      "design-systems",
+      "performance"
+    ],
+    "skills": [
+      {
+        "skillId": "html",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Semantic document structure underpins accessibility, SEO, and browser APIs."
+      },
+      {
+        "skillId": "css",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Required for layout grids, typography, theming, and visual fidelity."
+      },
+      {
+        "skillId": "javascript",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core execution language for browser interactivity, async flows, and state."
+      },
+      {
+        "skillId": "typescript",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Static typing prevents runtime bugs in component props and API contracts."
+      },
+      {
+        "skillId": "responsive-design",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Interfaces must work smoothly across mobile, tablet, and desktop viewports."
+      },
+      {
+        "skillId": "web-accessibility",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Keyboard navigation, focus states, ARIA semantics, and contrast are essential."
+      },
+      {
+        "skillId": "state-management",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Manages client UI state and asynchronous server cache predictably."
+      },
+      {
+        "skillId": "frontend-testing",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Component and E2E tests protect critical interactive user flows."
+      },
+      {
+        "skillId": "rest-apis",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Frontends consume REST endpoints with error handling, retries, and pagination."
+      },
+      {
+        "skillId": "git",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Standard collaboration workflow for code reviews and versioned releases."
+      },
+      {
+        "skillId": "tailwind-css",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Widely used utility-first styling approach for rapid design consistency."
+      },
+      {
+        "skillId": "web-performance",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Bundle splitting, lazy loading, and Core Web Vitals improve UX."
+      },
+      {
+        "skillId": "nextjs",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Optional SSR/SSG React meta-framework common in modern web teams."
+      },
+      {
+        "skillId": "ci-cd",
+        "requiredLevel": 1,
+        "weight": 1,
+        "rationale": "Optional familiarity with automated lint, typecheck, and build pipelines."
+      }
+    ],
+    "anyOfGroups": [
+      {
+        "id": "frontend-framework",
+        "label": "Modern Frontend Framework",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core requirement to build component-driven SPAs in at least one major framework.",
+        "options": [
+          {
+            "skillId": "react",
+            "rationale": "Most widely used component UI library ecosystem."
+          },
+          {
+            "skillId": "vue",
+            "rationale": "Approachable progressive framework with single-file components."
+          },
+          {
+            "skillId": "angular",
+            "rationale": "Opinionated TypeScript framework favored in enterprise apps."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai-ml-engineer",
+    "title": "AI/ML Engineer",
+    "description": "Develops, evaluates, packages, and serves reproducible machine learning and NLP systems grounded in sound statistics and software engineering.",
+    "interestTags": [
+      "machine-learning",
+      "nlp",
+      "python",
+      "data",
+      "deep-learning",
+      "evaluation",
+      "mlops"
+    ],
+    "skills": [
+      {
+        "skillId": "python",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Primary language for data workflows, ML libraries, and model serving."
+      },
+      {
+        "skillId": "statistics",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Essential for evaluating uncertainty, leakage, significance, and calibration."
+      },
+      {
+        "skillId": "linear-algebra",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Supports understanding embeddings, similarity metrics, and neural layers."
+      },
+      {
+        "skillId": "numpy",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Foundation for vectorized math and tensor manipulation in Python."
+      },
+      {
+        "skillId": "pandas",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Workhorse tool for cleaning, joining, and inspecting tabular datasets."
+      },
+      {
+        "skillId": "data-preprocessing",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Clean splits, missing-value handling, and feature scaling drive model quality."
+      },
+      {
+        "skillId": "machine-learning",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core modeling discipline spanning baselines, regularization, and ranking."
+      },
+      {
+        "skillId": "scikit-learn",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Standard library for reproducible baselines, pipelines, and metrics."
+      },
+      {
+        "skillId": "model-evaluation",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Rigorous held-out metrics and error analysis prevent misleading claims."
+      },
+      {
+        "skillId": "sql",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Commonly required to pull training features and inspect production records."
+      },
+      {
+        "skillId": "deep-learning",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Enables representation learning and fine-tuning neural architectures."
+      },
+      {
+        "skillId": "nlp",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Key for extraction, classification, and text preprocessing pipelines."
+      },
+      {
+        "skillId": "transformers-embeddings",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Powers semantic similarity, retrieval, and dense text matching."
+      },
+      {
+        "skillId": "fastapi",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Lightweight typed API framework widely used to serve Python ML models."
+      },
+      {
+        "skillId": "docker",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Packages model weights and pinned Python dependencies reproducibly."
+      },
+      {
+        "skillId": "mlops-basics",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Versioning, monitoring, and repeatable training/serving pipelines."
+      },
+      {
+        "skillId": "git",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Tracks code, configs, evaluation scripts, and dataset manifests."
+      },
+      {
+        "skillId": "automated-testing",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Unit, invariance, and data-validation tests catch silent ML regressions."
+      }
+    ],
+    "anyOfGroups": [
+      {
+        "id": "dl-framework",
+        "label": "Deep Learning Framework",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Working knowledge of at least one major neural-network framework.",
+        "options": [
+          {
+            "skillId": "pytorch",
+            "rationale": "Widely preferred framework for NLP and research workflows."
+          },
+          {
+            "skillId": "tensorflow",
+            "rationale": "Mature framework with Keras high-level APIs and serving tools."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "full-stack-engineer",
+    "title": "Full-Stack Engineer",
+    "description": "Delivers end-to-end web products spanning typed frontend interfaces, secure REST APIs, database schemas, automated tests, and CI/CD deployment.",
+    "interestTags": [
+      "web",
+      "apis",
+      "ui",
+      "databases",
+      "full-stack",
+      "deployment"
+    ],
+    "skills": [
+      {
+        "skillId": "html",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Semantic web structure for accessible UIs."
+      },
+      {
+        "skillId": "css",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Responsive layout, styling, and design fidelity."
+      },
+      {
+        "skillId": "javascript",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Shared browser and Node.js programming language."
+      },
+      {
+        "skillId": "typescript",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "End-to-end type safety across client and server."
+      },
+      {
+        "skillId": "rest-apis",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Designs clean HTTP contracts and error envelopes."
+      },
+      {
+        "skillId": "authentication",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Owns login, sessions, CSRF, and ownership checks."
+      },
+      {
+        "skillId": "sql",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Queries and models relational application data."
+      },
+      {
+        "skillId": "mongodb",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Document storage for flexible nested data."
+      },
+      {
+        "skillId": "web-security",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Protects browser and API surfaces against OWASP risks."
+      },
+      {
+        "skillId": "responsive-design",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Ensures mobile and desktop usability."
+      },
+      {
+        "skillId": "automated-testing",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "API and unit tests guard core business logic."
+      },
+      {
+        "skillId": "frontend-testing",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Component and E2E tests protect user journeys."
+      },
+      {
+        "skillId": "docker",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Reproducible packaging for local and cloud runs."
+      },
+      {
+        "skillId": "ci-cd",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Automates lint, typecheck, test, and build pipelines."
+      },
+      {
+        "skillId": "git",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Standard version control and code review workflow."
+      },
+      {
+        "skillId": "web-accessibility",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Keyboard navigation and screen-reader friendliness."
+      }
+    ],
+    "anyOfGroups": [
+      {
+        "id": "fs-frontend",
+        "label": "Frontend Framework",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Builds interactive SPAs with one major UI framework.",
+        "options": [
+          {
+            "skillId": "react",
+            "rationale": "Widely adopted component ecosystem."
+          },
+          {
+            "skillId": "vue",
+            "rationale": "Progressive reactive UI framework."
+          },
+          {
+            "skillId": "angular",
+            "rationale": "TypeScript enterprise UI framework."
+          }
+        ]
+      },
+      {
+        "id": "fs-backend",
+        "label": "Backend Framework",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Implements typed HTTP APIs in one web framework.",
+        "options": [
+          {
+            "skillId": "express",
+            "rationale": "Minimal Node.js middleware framework."
+          },
+          {
+            "skillId": "nestjs",
+            "rationale": "Structured TypeScript Node.js framework."
+          },
+          {
+            "skillId": "fastapi",
+            "rationale": "Typed Python HTTP API framework."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "description": "Applies statistical inference, experimentation, exploratory analysis, and predictive modeling to answer ambiguous product and business questions.",
+    "interestTags": [
+      "data",
+      "statistics",
+      "machine-learning",
+      "experimentation",
+      "analytics",
+      "python"
+    ],
+    "skills": [
+      {
+        "skillId": "python",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Primary language for data analysis and modeling."
+      },
+      {
+        "skillId": "sql",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Extracts cohorts, features, and metrics from warehouses."
+      },
+      {
+        "skillId": "statistics",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core foundation for inference and uncertainty."
+      },
+      {
+        "skillId": "pandas",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Daily tool for cleaning and aggregating tabular data."
+      },
+      {
+        "skillId": "exploratory-data-analysis",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Spots data bugs, skewness, and patterns early."
+      },
+      {
+        "skillId": "machine-learning",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Builds interpretable predictive models."
+      },
+      {
+        "skillId": "scikit-learn",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Standard pipelines and baseline estimators."
+      },
+      {
+        "skillId": "ab-testing",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Measures causal impact of product changes."
+      },
+      {
+        "skillId": "data-visualization",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Communicates distributions and results visually."
+      },
+      {
+        "skillId": "model-evaluation",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Prevents leakage and misleading metrics."
+      },
+      {
+        "skillId": "storytelling-data",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Turns quantitative output into clear decisions."
+      },
+      {
+        "skillId": "numpy",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Vectorized numeric operations."
+      },
+      {
+        "skillId": "xgboost-lightgbm",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Strong performance on structured tabular problems."
+      },
+      {
+        "skillId": "git",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Reproducible analysis code versioning."
+      }
+    ],
+    "anyOfGroups": [
+      {
+        "id": "ds-stats-lang",
+        "label": "Secondary Statistical Tooling",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Optional familiarity with R or specialized Bayesian tooling.",
+        "options": [
+          {
+            "skillId": "r",
+            "rationale": "Dedicated statistical computing ecosystem."
+          },
+          {
+            "skillId": "bayesian-modeling",
+            "rationale": "Probabilistic inference for small/noisy samples."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "description": "Transforms raw operational records into trustworthy SQL metrics, KPI dashboards, and concise business recommendations for stakeholders.",
+    "interestTags": [
+      "analytics",
+      "sql",
+      "dashboards",
+      "business",
+      "data",
+      "visualization"
+    ],
+    "skills": [
+      {
+        "skillId": "sql",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core daily tool for querying business tables."
+      },
+      {
+        "skillId": "sql-analytics",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Window functions, CTEs, and cohort queries."
+      },
+      {
+        "skillId": "excel-spreadsheets",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Rapid reconciliation, pivots, and ad-hoc models."
+      },
+      {
+        "skillId": "bi-dashboards",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Builds maintained stakeholder KPI dashboards."
+      },
+      {
+        "skillId": "data-visualization",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Designs clear, honest charts without distortion."
+      },
+      {
+        "skillId": "storytelling-data",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Translates numbers into clear executive narratives."
+      },
+      {
+        "skillId": "statistics",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Avoids misinterpreting noise or small samples."
+      },
+      {
+        "skillId": "exploratory-data-analysis",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Profiles raw extracts and checks anomalies."
+      },
+      {
+        "skillId": "data-modeling",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Joins fact and dimension tables accurately."
+      },
+      {
+        "skillId": "python",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Automates repeatable extracts and reporting."
+      },
+      {
+        "skillId": "pandas",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Tabular wrangling beyond spreadsheet limits."
+      },
+      {
+        "skillId": "ab-testing",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Supports basic experiment readouts."
+      }
+    ],
+    "anyOfGroups": []
+  },
+  {
+    "id": "data-engineer",
+    "title": "Data Engineer",
+    "description": "Designs, orchestrates, tests, and scales reliable batch and streaming data pipelines, analytical warehouses, and lakehouse storage.",
+    "interestTags": [
+      "data",
+      "pipelines",
+      "sql",
+      "distributed-systems",
+      "cloud",
+      "databases"
+    ],
+    "skills": [
+      {
+        "skillId": "python",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core language for ingestion, PySpark, and Airflow."
+      },
+      {
+        "skillId": "sql",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Essential for transformations and warehouse modeling."
+      },
+      {
+        "skillId": "etl-elt",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core responsibility for building reliable pipelines."
+      },
+      {
+        "skillId": "data-modeling",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Designs star schemas and grain-correct marts."
+      },
+      {
+        "skillId": "data-warehousing",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Optimizes partitioning, clustering, and warehouse cost."
+      },
+      {
+        "skillId": "apache-airflow",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Orchestrates schedules, retries, and backfills."
+      },
+      {
+        "skillId": "dbt",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Versioned SQL transformations and tests."
+      },
+      {
+        "skillId": "data-quality",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Catches schema drift, nulls, and stale tables."
+      },
+      {
+        "skillId": "distributed-data",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Reasons about partitioning, skew, and idempotency."
+      },
+      {
+        "skillId": "docker",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Packages pipeline tasks reproducibly."
+      },
+      {
+        "skillId": "linux",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Operates CLI jobs and inspects worker logs."
+      },
+      {
+        "skillId": "git",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Versions SQL models and DAG code."
+      },
+      {
+        "skillId": "apache-spark",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Handles large-scale distributed batch transforms."
+      },
+      {
+        "skillId": "message-queues",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Supports event-driven streaming ingestion."
+      },
+      {
+        "skillId": "data-governance",
+        "requiredLevel": 1,
+        "weight": 1,
+        "rationale": "Tracks PII masking, lineage, and retention."
+      }
+    ],
+    "anyOfGroups": [
+      {
+        "id": "de-cloud",
+        "label": "Cloud Data Platform",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Hands-on experience with one major cloud ecosystem.",
+        "options": [
+          {
+            "skillId": "aws",
+            "rationale": "S3, Glue, EMR, and Redshift ecosystem."
+          },
+          {
+            "skillId": "gcp",
+            "rationale": "GCS, BigQuery, and Dataflow ecosystem."
+          },
+          {
+            "skillId": "azure",
+            "rationale": "ADLS, Synapse, and Data Factory ecosystem."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mlops-engineer",
+    "title": "MLOps Engineer",
+    "description": "Bridges ML research and production operations with reproducible training pipelines, model registries, serving APIs, containers, and drift monitoring.",
+    "interestTags": [
+      "mlops",
+      "docker",
+      "cloud",
+      "automation",
+      "machine-learning",
+      "observability"
+    ],
+    "skills": [
+      {
+        "skillId": "python",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core scripting, serving, and pipeline language."
+      },
+      {
+        "skillId": "docker",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Packages model weights and pinned deps reproducibly."
+      },
+      {
+        "skillId": "mlops-basics",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Owns end-to-end model lifecycle reliability."
+      },
+      {
+        "skillId": "ci-cd",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Automates tests, training checks, and container deploys."
+      },
+      {
+        "skillId": "fastapi",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Serves low-latency typed inference endpoints."
+      },
+      {
+        "skillId": "kubernetes",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Orchestrates scalable model serving workloads."
+      },
+      {
+        "skillId": "mlflow",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Tracks experiments, artifacts, and model versions."
+      },
+      {
+        "skillId": "data-drift-monitoring",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Detects input skew and silent quality decay."
+      },
+      {
+        "skillId": "observability",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Structured logging, tracing, and p95 latency metrics."
+      },
+      {
+        "skillId": "model-evaluation",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Enforces quality gates before rollout."
+      },
+      {
+        "skillId": "linux",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Debugs containers, memory, and CPU usage."
+      },
+      {
+        "skillId": "git",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Tracks code, configs, and pipeline specs."
+      },
+      {
+        "skillId": "terraform",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Provisions reproducible ML serving infrastructure."
+      },
+      {
+        "skillId": "dvc",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Links large dataset versions to Git commits."
+      },
+      {
+        "skillId": "model-optimization",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Reduces serving latency and memory footprint."
+      }
+    ],
+    "anyOfGroups": [
+      {
+        "id": "mlops-cloud",
+        "label": "Cloud Provider",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Runs managed registries and inference hosts in one cloud.",
+        "options": [
+          {
+            "skillId": "aws",
+            "rationale": "ECR, ECS/EKS, S3, and SageMaker."
+          },
+          {
+            "skillId": "gcp",
+            "rationale": "Artifact Registry, Cloud Run, GKE, Vertex."
+          },
+          {
+            "skillId": "azure",
+            "rationale": "ACR, AKS, and Azure ML."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "devops-engineer",
+    "title": "DevOps Engineer",
+    "description": "Automates infrastructure provisioning, CI/CD delivery, container orchestration, observability, reliability, and incident response.",
+    "interestTags": [
+      "devops",
+      "cloud",
+      "containers",
+      "automation",
+      "linux",
+      "reliability"
+    ],
+    "skills": [
+      {
+        "skillId": "linux",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Core operating system environment for servers."
+      },
+      {
+        "skillId": "docker",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Standard container build and runtime tooling."
+      },
+      {
+        "skillId": "ci-cd",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Owns automated lint, test, build, and release flows."
+      },
+      {
+        "skillId": "kubernetes",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Orchestrates resilient multi-service clusters."
+      },
+      {
+        "skillId": "terraform",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Declarative versioned infrastructure provisioning."
+      },
+      {
+        "skillId": "observability",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Logs, metrics, health probes, and tracing."
+      },
+      {
+        "skillId": "computer-networking",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Debugs DNS, TLS, routing, and firewalls."
+      },
+      {
+        "skillId": "git",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "GitOps workflows and pull-request reviews."
+      },
+      {
+        "skillId": "grafana",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Visualizes SLOs, latency, and alert budgets."
+      },
+      {
+        "skillId": "incident-response",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Leads calm triage, runbooks, and postmortems."
+      },
+      {
+        "skillId": "secrets-management",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Prevents credential leaks across pipelines."
+      },
+      {
+        "skillId": "nginx-reverse-proxy",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Handles TLS termination and ingress routing."
+      },
+      {
+        "skillId": "python",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Writes automation tooling beyond shell scripts."
+      },
+      {
+        "skillId": "ansible",
+        "requiredLevel": 1,
+        "weight": 1,
+        "rationale": "Optional configuration management for VMs."
+      }
+    ],
+    "anyOfGroups": [
+      {
+        "id": "devops-cloud",
+        "label": "Major Cloud Provider",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Production administration of at least one major cloud.",
+        "options": [
+          {
+            "skillId": "aws",
+            "rationale": "Widest enterprise cloud footprint."
+          },
+          {
+            "skillId": "gcp",
+            "rationale": "Strong Kubernetes and managed container UX."
+          },
+          {
+            "skillId": "azure",
+            "rationale": "Widely adopted in enterprise ecosystems."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cloud-security-engineer",
+    "title": "Cloud Security Engineer",
+    "description": "Hardens web APIs, cloud IAM, containers, networks, and CI/CD pipelines through threat modeling, least-privilege policies, and automated security checks.",
+    "interestTags": [
+      "security",
+      "cloud",
+      "privacy",
+      "networking",
+      "compliance",
+      "automation"
+    ],
+    "skills": [
+      {
+        "skillId": "web-security",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Guards services against OWASP Top 10 threats."
+      },
+      {
+        "skillId": "authentication",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Reviews token rotation, cookies, CSRF, and RBAC."
+      },
+      {
+        "skillId": "iam-least-privilege",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Eliminates overly broad service and user roles."
+      },
+      {
+        "skillId": "computer-networking",
+        "requiredLevel": 3,
+        "weight": 3,
+        "rationale": "Understands VPCs, TLS, DNS, and segmentation."
+      },
+      {
+        "skillId": "tls-cryptography",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Enforces safe hashing, encryption, and HTTPS."
+      },
+      {
+        "skillId": "threat-modeling",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Finds design risks before code ships."
+      },
+      {
+        "skillId": "sast-dast",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Automates vulnerability checks in CI/CD."
+      },
+      {
+        "skillId": "secrets-management",
+        "requiredLevel": 3,
+        "weight": 2,
+        "rationale": "Prevents secret leakage and enforces rotation."
+      },
+      {
+        "skillId": "container-security",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Hardens Docker images and supply-chain builds."
+      },
+      {
+        "skillId": "network-security",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Configures WAF, security groups, and egress rules."
+      },
+      {
+        "skillId": "linux",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Audits permissions, processes, and hardening."
+      },
+      {
+        "skillId": "privacy-engineering",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Enforces PII minimization, consent, and deletion."
+      },
+      {
+        "skillId": "siem-logging",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Detects anomalous access via audit logs."
+      },
+      {
+        "skillId": "docker",
+        "requiredLevel": 2,
+        "weight": 1,
+        "rationale": "Reviews containerized runtime setups."
+      }
+    ],
+    "anyOfGroups": [
+      {
+        "id": "sec-cloud",
+        "label": "Cloud Platform",
+        "requiredLevel": 2,
+        "weight": 2,
+        "rationale": "Secures IAM and networking inside one major cloud.",
+        "options": [
+          {
+            "skillId": "aws",
+            "rationale": "IAM, VPC, KMS, CloudTrail, GuardDuty."
+          },
+          {
+            "skillId": "gcp",
+            "rationale": "Cloud IAM, VPC Service Controls, KMS."
+          },
+          {
+            "skillId": "azure",
+            "rationale": "Entra ID, Key Vault, NSGs, Defender."
+          }
+        ]
+      }
+    ]
+  }
+]

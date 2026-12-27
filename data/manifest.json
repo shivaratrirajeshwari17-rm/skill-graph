@@ -1,0 +1,26 @@
+{
+  "datasetVersion": "1.0.0",
+  "createdAt": "2026-12-27",
+  "scope": "phase-9-full-10-roles",
+  "notes": "Full MVP taxonomy covering 10 technology roles, canonical skills across engineering, data, ML, MLOps, DevOps, cloud, security, and testing, verified free resources, and projects.",
+  "counts": {
+    "skills": 156,
+    "roles": 10,
+    "resources": 58,
+    "projects": 15
+  },
+  "sources": [
+    {
+      "name": "O*NET Content Model",
+      "license": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "usage": "Structural reference for role and skill naming; SkillGraph values (levels, weights, transfer scores, prerequisites, implies) are curated by judgment."
+    },
+    {
+      "name": "ESCO (European Commission)",
+      "license": "Commission Decision 2011/833/EU",
+      "url": "https://esco.ec.europa.eu/",
+      "usage": "Conceptual reference for digital skill grouping; SkillGraph adapts and extends descriptions and relationships."
+    }
+  ]
+}

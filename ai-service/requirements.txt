@@ -1,0 +1,14 @@
+# Pinned Phase 3 dependencies (CPU-only PyTorch via extra-index-url in Dockerfile / setup)
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi==0.168.5
+uvicorn==0.58.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-multipart==0.0.37
+pdfplumber==0.11.11
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+spacy==3.8.21
+torch==2.16.0+cpu
+sentence-transformers==6.3.0

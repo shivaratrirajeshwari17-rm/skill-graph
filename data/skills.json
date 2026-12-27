@@ -1,0 +1,3167 @@
+[
+  {
+    "id": "python",
+    "name": "Python",
+    "aliases": [
+      "python3",
+      "py"
+    ],
+    "category": "language",
+    "description": "General-purpose, high-level programming language widely used for backend web services, automation, data analysis, and machine learning.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "r",
+        "transfer": 0.2
+      },
+      {
+        "skillId": "javascript",
+        "transfer": 0.15
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "aliases": [
+      "js",
+      "ecmascript",
+      "es6"
+    ],
+    "category": "language",
+    "description": "Dynamic scripting language of the web used to build interactive browser interfaces and server-side applications with Node.js.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "typescript",
+        "transfer": 0.45
+      },
+      {
+        "skillId": "python",
+        "transfer": 0.15
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "aliases": [
+      "ts"
+    ],
+    "category": "language",
+    "description": "Statically typed superset of JavaScript that adds type checking and tooling support for large-scale frontend and backend applications.",
+    "prerequisites": [
+      "javascript"
+    ],
+    "implies": [
+      "javascript"
+    ],
+    "related": [
+      {
+        "skillId": "javascript",
+        "transfer": 0.5
+      },
+      {
+        "skillId": "java",
+        "transfer": 0.15
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "aliases": [
+      "java se",
+      "jvm java"
+    ],
+    "category": "language",
+    "description": "Object-oriented, statically typed programming language running on the JVM, commonly used for enterprise backend services and distributed systems.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "typescript",
+        "transfer": 0.15
+      },
+      {
+        "skillId": "go",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "go",
+    "name": "Go",
+    "aliases": [
+      "golang"
+    ],
+    "category": "language",
+    "description": "Compiled, statically typed systems and backend programming language designed by Google with built-in concurrency primitives.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "java",
+        "transfer": 0.2
+      },
+      {
+        "skillId": "c",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": true
+  },
+  {
+    "id": "c",
+    "name": "C",
+    "aliases": [
+      "c programming",
+      "ansi c"
+    ],
+    "category": "language",
+    "description": "Low-level procedural programming language used for operating systems, embedded firmware, and performance-critical libraries.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "go",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": true
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "aliases": [
+      "r programming",
+      "rstats"
+    ],
+    "category": "language",
+    "description": "Statistical computing language and environment used for exploratory data analysis, statistical modeling, and visualization.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "python",
+        "transfer": 0.2
+      },
+      {
+        "skillId": "statistics",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": true
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "aliases": [
+      "structured query language"
+    ],
+    "category": "database",
+    "description": "Declarative query language for defining schemas, filtering, aggregating, and joining relational database records.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "postgresql",
+        "transfer": 0.4
+      },
+      {
+        "skillId": "mysql",
+        "transfer": 0.4
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "html",
+    "name": "HTML",
+    "aliases": [
+      "html5",
+      "semantic html"
+    ],
+    "category": "frontend",
+    "description": "Standard markup language for structuring web page content, forms, and accessible document semantics.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "css",
+    "name": "CSS",
+    "aliases": [
+      "css3",
+      "cascading style sheets"
+    ],
+    "category": "frontend",
+    "description": "Stylesheet language controlling visual presentation, layout grids, typography, colors, and responsive breakpoints on web pages.",
+    "prerequisites": [
+      "html"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "tailwind-css",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "tailwind-css",
+    "name": "Tailwind CSS",
+    "aliases": [
+      "tailwind",
+      "tailwindcss"
+    ],
+    "category": "frontend",
+    "description": "Utility-first CSS framework for rapidly composing responsive and consistent user interfaces using composable class names.",
+    "prerequisites": [
+      "css"
+    ],
+    "implies": [
+      "css"
+    ],
+    "related": [
+      {
+        "skillId": "css",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "responsive-design",
+    "name": "Responsive Design",
+    "aliases": [
+      "responsive web design",
+      "mobile-first design"
+    ],
+    "category": "frontend",
+    "description": "Designing web layouts that adapt smoothly across mobile, tablet, and desktop viewport sizes using fluid grids and media queries.",
+    "prerequisites": [
+      "html",
+      "css"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "web-accessibility",
+        "transfer": 0.15
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "web-accessibility",
+    "name": "Web Accessibility",
+    "aliases": [
+      "a11y",
+      "wcag",
+      "aria"
+    ],
+    "category": "frontend",
+    "description": "Building inclusive web interfaces supporting screen readers, keyboard navigation, sufficient contrast, and WCAG standards.",
+    "prerequisites": [
+      "html",
+      "css"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "responsive-design",
+        "transfer": 0.15
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "aliases": [
+      "reactjs",
+      "react.js"
+    ],
+    "category": "frontend",
+    "description": "Component-based JavaScript library for building declarative, stateful user interfaces using hooks and virtual DOM reconciliation.",
+    "prerequisites": [
+      "javascript",
+      "html",
+      "css"
+    ],
+    "implies": [
+      "javascript",
+      "html"
+    ],
+    "related": [
+      {
+        "skillId": "vue",
+        "transfer": 0.35
+      },
+      {
+        "skillId": "angular",
+        "transfer": 0.3
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "vue",
+    "name": "Vue.js",
+    "aliases": [
+      "vue",
+      "vuejs",
+      "vue3"
+    ],
+    "category": "frontend",
+    "description": "Progressive JavaScript framework for building interactive web interfaces with single-file components and reactive state.",
+    "prerequisites": [
+      "javascript",
+      "html",
+      "css"
+    ],
+    "implies": [
+      "javascript",
+      "html"
+    ],
+    "related": [
+      {
+        "skillId": "react",
+        "transfer": 0.35
+      },
+      {
+        "skillId": "angular",
+        "transfer": 0.3
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "aliases": [
+      "angularjs",
+      "angular framework"
+    ],
+    "category": "frontend",
+    "description": "TypeScript-based web application framework providing dependency injection, routing, forms, and opinionated component architecture.",
+    "prerequisites": [
+      "typescript",
+      "html",
+      "css"
+    ],
+    "implies": [
+      "typescript",
+      "javascript",
+      "html"
+    ],
+    "related": [
+      {
+        "skillId": "react",
+        "transfer": 0.3
+      },
+      {
+        "skillId": "vue",
+        "transfer": 0.3
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "aliases": [
+      "next.js",
+      "next js"
+    ],
+    "category": "frontend",
+    "description": "Full-stack React framework supporting server-side rendering, static generation, file-based routing, and API routes.",
+    "prerequisites": [
+      "react",
+      "typescript"
+    ],
+    "implies": [
+      "react",
+      "javascript"
+    ],
+    "related": [
+      {
+        "skillId": "react",
+        "transfer": 0.45
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "state-management",
+    "name": "Frontend State Management",
+    "aliases": [
+      "redux",
+      "zustand",
+      "pinia",
+      "state management"
+    ],
+    "category": "frontend",
+    "description": "Patterns and libraries for managing predictable client-side UI and server-cache state across complex single-page applications.",
+    "prerequisites": [
+      "javascript"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "react",
+        "transfer": 0.2
+      },
+      {
+        "skillId": "vue",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "web-performance",
+    "name": "Web Performance",
+    "aliases": [
+      "core web vitals",
+      "frontend performance",
+      "lighthouse"
+    ],
+    "category": "frontend",
+    "description": "Measuring and optimizing web loading speed, rendering responsiveness, bundle size, caching, and runtime efficiency.",
+    "prerequisites": [
+      "javascript",
+      "html",
+      "css"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "aliases": [
+      "node",
+      "node.js runtime"
+    ],
+    "category": "backend",
+    "description": "Event-driven JavaScript runtime built on V8 for executing scalable backend APIs, CLIs, and network services.",
+    "prerequisites": [
+      "javascript"
+    ],
+    "implies": [
+      "javascript"
+    ],
+    "related": [
+      {
+        "skillId": "express",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "express",
+    "name": "Express.js",
+    "aliases": [
+      "express",
+      "expressjs"
+    ],
+    "category": "backend",
+    "description": "Minimal, unopinionated Node.js web framework for building HTTP APIs, routing, and composable request middleware pipelines.",
+    "prerequisites": [
+      "nodejs",
+      "rest-apis"
+    ],
+    "implies": [
+      "nodejs",
+      "javascript"
+    ],
+    "related": [
+      {
+        "skillId": "fastapi",
+        "transfer": 0.3
+      },
+      {
+        "skillId": "spring-boot",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "fastapi",
+    "name": "FastAPI",
+    "aliases": [
+      "fast api"
+    ],
+    "category": "backend",
+    "description": "Modern Python web framework for building typed, high-performance HTTP APIs with automatic OpenAPI schema generation and Pydantic validation.",
+    "prerequisites": [
+      "python",
+      "rest-apis"
+    ],
+    "implies": [
+      "python",
+      "rest-apis"
+    ],
+    "related": [
+      {
+        "skillId": "express",
+        "transfer": 0.3
+      },
+      {
+        "skillId": "spring-boot",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "spring-boot",
+    "name": "Spring Boot",
+    "aliases": [
+      "spring",
+      "springboot"
+    ],
+    "category": "backend",
+    "description": "Convention-over-configuration Java framework for building production-ready REST APIs, microservices, and data-backed applications.",
+    "prerequisites": [
+      "java",
+      "rest-apis"
+    ],
+    "implies": [
+      "java"
+    ],
+    "related": [
+      {
+        "skillId": "express",
+        "transfer": 0.25
+      },
+      {
+        "skillId": "fastapi",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "rest-apis",
+    "name": "REST API Design",
+    "aliases": [
+      "rest",
+      "restful api",
+      "rest api",
+      "http apis"
+    ],
+    "category": "backend",
+    "description": "Designing resource-oriented HTTP APIs using standard methods, status codes, pagination, validation, and versioned error contracts.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "graphql",
+        "transfer": 0.3
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "graphql",
+    "name": "GraphQL",
+    "aliases": [
+      "gql"
+    ],
+    "category": "backend",
+    "description": "Query language and runtime for APIs that enables clients to request exact typed data shapes from a schema-defined endpoint.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "rest-apis",
+        "transfer": 0.3
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "authentication",
+    "name": "Authentication & Authorization",
+    "aliases": [
+      "jwt",
+      "oauth",
+      "oauth2",
+      "rbac",
+      "authn",
+      "authz"
+    ],
+    "category": "backend",
+    "description": "Implementing secure login, password hashing, token lifecycle management, session cookies, and role-based access control.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "web-security",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "web-security",
+    "name": "Web Security",
+    "aliases": [
+      "owasp",
+      "appsec",
+      "csrf",
+      "xss"
+    ],
+    "category": "backend",
+    "description": "Protecting web services and browsers against injection, CSRF, XSS, broken access control, misconfigurations, and secret leaks.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "authentication",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "system-design",
+    "name": "System Design",
+    "aliases": [
+      "distributed systems",
+      "software architecture",
+      "scalability"
+    ],
+    "category": "fundamentals",
+    "description": "Architecting reliable, scalable software systems covering caching, queues, load balancing, partitioning, and failure handling.",
+    "prerequisites": [
+      "rest-apis",
+      "sql"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "caching",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "aliases": [
+      "postgres",
+      "psql"
+    ],
+    "category": "database",
+    "description": "Open-source relational database management system known for ACID transactions, indexing strategies, JSONB support, and SQL compliance.",
+    "prerequisites": [
+      "sql"
+    ],
+    "implies": [
+      "sql"
+    ],
+    "related": [
+      {
+        "skillId": "mysql",
+        "transfer": 0.45
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "mysql",
+    "name": "MySQL",
+    "aliases": [
+      "mariadb"
+    ],
+    "category": "database",
+    "description": "Widely deployed open-source relational database system used for transactional web applications and structured storage.",
+    "prerequisites": [
+      "sql"
+    ],
+    "implies": [
+      "sql"
+    ],
+    "related": [
+      {
+        "skillId": "postgresql",
+        "transfer": 0.45
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "aliases": [
+      "mongoose",
+      "mongo"
+    ],
+    "category": "database",
+    "description": "Document-oriented NoSQL database storing flexible JSON-like records with secondary indexes and aggregation pipelines.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "postgresql",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "caching",
+    "name": "Caching & Redis",
+    "aliases": [
+      "redis",
+      "in-memory cache"
+    ],
+    "category": "database",
+    "description": "Improving read latency and reducing database load using key-value stores such as Redis, TTL eviction, and HTTP cache headers.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "system-design",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "data-structures-algorithms",
+    "name": "Data Structures & Algorithms",
+    "aliases": [
+      "dsa",
+      "algorithms",
+      "data structures"
+    ],
+    "category": "fundamentals",
+    "description": "Foundational problem-solving knowledge covering arrays, hash maps, trees, graphs, sorting, search, and time-space complexity analysis.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "aliases": [
+      "git version control",
+      "github",
+      "gitlab"
+    ],
+    "category": "fundamentals",
+    "description": "Distributed version control system for branching, merging, code review pull requests, and tracking source code history.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "linux",
+    "name": "Linux & Command Line",
+    "aliases": [
+      "bash",
+      "shell scripting",
+      "unix",
+      "cli"
+    ],
+    "category": "devops-cloud",
+    "description": "Navigating Unix-like operating systems, process management, permissions, environment variables, pipes, and shell automation.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "aliases": [
+      "containers",
+      "containerization",
+      "dockerfile",
+      "docker compose"
+    ],
+    "category": "devops-cloud",
+    "description": "Container platform for packaging applications and dependencies into reproducible images for consistent local and cloud deployment.",
+    "prerequisites": [
+      "linux"
+    ],
+    "implies": [
+      "linux"
+    ],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "ci-cd",
+    "name": "CI/CD",
+    "aliases": [
+      "github actions",
+      "continuous integration",
+      "continuous deployment",
+      "cicd"
+    ],
+    "category": "devops-cloud",
+    "description": "Automating linting, testing, builds, and deployments on every code change using pipelines such as GitHub Actions.",
+    "prerequisites": [
+      "git"
+    ],
+    "implies": [
+      "git"
+    ],
+    "related": [
+      {
+        "skillId": "docker",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "observability",
+    "name": "Logging & Observability",
+    "aliases": [
+      "structured logging",
+      "monitoring",
+      "prometheus",
+      "opentelemetry"
+    ],
+    "category": "devops-cloud",
+    "description": "Instrumenting services with structured logs, request tracing, health probes, latency percentiles, and error alerts.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "automated-testing",
+    "name": "Automated Testing",
+    "aliases": [
+      "unit testing",
+      "integration testing",
+      "pytest",
+      "vitest",
+      "jest"
+    ],
+    "category": "testing-quality",
+    "description": "Writing repeatable unit, integration, and end-to-end tests with assertions, fixtures, and coverage checks to prevent regressions.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "frontend-testing",
+    "name": "Frontend & E2E Testing",
+    "aliases": [
+      "react testing library",
+      "playwright",
+      "cypress",
+      "e2e testing"
+    ],
+    "category": "testing-quality",
+    "description": "Testing rendered UI components for user interactions, accessibility roles, and end-to-end browser workflows.",
+    "prerequisites": [
+      "javascript",
+      "automated-testing"
+    ],
+    "implies": [
+      "automated-testing"
+    ],
+    "related": [
+      {
+        "skillId": "automated-testing",
+        "transfer": 0.4
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "linear-algebra",
+    "name": "Linear Algebra",
+    "aliases": [
+      "matrices",
+      "vector spaces"
+    ],
+    "category": "data",
+    "description": "Mathematical foundation covering vectors, matrices, dot products, eigenvalues, and decompositions underlying machine learning models.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "statistics",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "statistics",
+    "name": "Probability & Statistics",
+    "aliases": [
+      "probability",
+      "hypothesis testing",
+      "bayesian statistics"
+    ],
+    "category": "data",
+    "description": "Reasoning about distributions, sampling, confidence intervals, hypothesis tests, and uncertainty in data and model evaluation.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "linear-algebra",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "numpy",
+    "name": "NumPy",
+    "aliases": [
+      "numerical python"
+    ],
+    "category": "data",
+    "description": "Python library for fast vectorized numerical computing over multi-dimensional arrays and linear algebra operations.",
+    "prerequisites": [
+      "python"
+    ],
+    "implies": [
+      "python"
+    ],
+    "related": [
+      {
+        "skillId": "pandas",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "pandas",
+    "name": "Pandas",
+    "aliases": [
+      "dataframes"
+    ],
+    "category": "data",
+    "description": "Python library for tabular data manipulation, cleaning, grouping, joining, and exploratory analysis.",
+    "prerequisites": [
+      "python",
+      "numpy"
+    ],
+    "implies": [
+      "python"
+    ],
+    "related": [
+      {
+        "skillId": "sql",
+        "transfer": 0.3
+      },
+      {
+        "skillId": "numpy",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "data-preprocessing",
+    "name": "Data Preprocessing & Feature Engineering",
+    "aliases": [
+      "feature engineering",
+      "data cleaning",
+      "etl preprocessing"
+    ],
+    "category": "data",
+    "description": "Handling missing values, outliers, encoding, scaling, train/test splitting without leakage, and crafting informative model features.",
+    "prerequisites": [
+      "pandas",
+      "statistics"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "machine-learning",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "machine-learning",
+    "name": "Machine Learning",
+    "aliases": [
+      "ml",
+      "supervised learning",
+      "unsupervised learning",
+      "classical ml"
+    ],
+    "category": "ml-ai",
+    "description": "Building predictive models for classification, regression, clustering, and ranking with proper cross-validation and regularization.",
+    "prerequisites": [
+      "python",
+      "linear-algebra",
+      "statistics",
+      "data-preprocessing"
+    ],
+    "implies": [
+      "python"
+    ],
+    "related": [
+      {
+        "skillId": "deep-learning",
+        "transfer": 0.3
+      },
+      {
+        "skillId": "scikit-learn",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "scikit-learn",
+    "name": "scikit-learn",
+    "aliases": [
+      "sklearn",
+      "scikit learn"
+    ],
+    "category": "ml-ai",
+    "description": "Python machine learning library providing consistent estimators, pipelines, preprocessing utilities, and evaluation metrics.",
+    "prerequisites": [
+      "python",
+      "numpy",
+      "machine-learning"
+    ],
+    "implies": [
+      "python",
+      "machine-learning"
+    ],
+    "related": [
+      {
+        "skillId": "machine-learning",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "deep-learning",
+    "name": "Deep Learning",
+    "aliases": [
+      "neural networks",
+      "dl",
+      "backpropagation"
+    ],
+    "category": "ml-ai",
+    "description": "Training multi-layer neural networks using gradient-based optimization, regularization, and architectures such as CNNs and transformers.",
+    "prerequisites": [
+      "python",
+      "linear-algebra",
+      "machine-learning"
+    ],
+    "implies": [
+      "python",
+      "machine-learning"
+    ],
+    "related": [
+      {
+        "skillId": "pytorch",
+        "transfer": 0.35
+      },
+      {
+        "skillId": "tensorflow",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "pytorch",
+    "name": "PyTorch",
+    "aliases": [
+      "torch"
+    ],
+    "category": "ml-ai",
+    "description": "Flexible Python deep learning framework featuring dynamic computation graphs, autograd, and broad research and production adoption.",
+    "prerequisites": [
+      "python",
+      "numpy",
+      "deep-learning"
+    ],
+    "implies": [
+      "python",
+      "deep-learning"
+    ],
+    "related": [
+      {
+        "skillId": "tensorflow",
+        "transfer": 0.45
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "tensorflow",
+    "name": "TensorFlow",
+    "aliases": [
+      "keras",
+      "tf"
+    ],
+    "category": "ml-ai",
+    "description": "End-to-end machine learning framework for defining, training, and exporting neural networks using TensorFlow and Keras APIs.",
+    "prerequisites": [
+      "python",
+      "numpy",
+      "deep-learning"
+    ],
+    "implies": [
+      "python",
+      "deep-learning"
+    ],
+    "related": [
+      {
+        "skillId": "pytorch",
+        "transfer": 0.45
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "nlp",
+    "name": "Natural Language Processing",
+    "aliases": [
+      "nlp",
+      "text mining",
+      "spacy",
+      "tokenization"
+    ],
+    "category": "ml-ai",
+    "description": "Extracting structured meaning from text using tokenization, rule-based matching, named entity recognition, and sequence models.",
+    "prerequisites": [
+      "python",
+      "machine-learning"
+    ],
+    "implies": [
+      "python"
+    ],
+    "related": [
+      {
+        "skillId": "transformers-embeddings",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "transformers-embeddings",
+    "name": "Transformers & Embeddings",
+    "aliases": [
+      "sentence transformers",
+      "huggingface",
+      "semantic search",
+      "vector embeddings"
+    ],
+    "category": "ml-ai",
+    "description": "Using pretrained transformer encoders and dense vector embeddings for semantic similarity, retrieval, and text classification.",
+    "prerequisites": [
+      "nlp",
+      "deep-learning"
+    ],
+    "implies": [
+      "nlp"
+    ],
+    "related": [
+      {
+        "skillId": "nlp",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "model-evaluation",
+    "name": "Model Evaluation & Experimentation",
+    "aliases": [
+      "precision recall f1",
+      "ablation",
+      "error analysis",
+      "cross-validation"
+    ],
+    "category": "ml-ai",
+    "description": "Measuring model quality on held-out splits with task-appropriate metrics, calibration, error analysis, and fairness checks.",
+    "prerequisites": [
+      "statistics",
+      "machine-learning"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "automated-testing",
+        "transfer": 0.15
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "mlops-basics",
+    "name": "ML Deployment & MLOps",
+    "aliases": [
+      "mlops",
+      "model serving",
+      "model monitoring",
+      "experiment tracking"
+    ],
+    "category": "ml-ai",
+    "description": "Packaging, versioning, serving, and monitoring trained models reliably via APIs and containers with reproducible pipelines.",
+    "prerequisites": [
+      "python",
+      "docker",
+      "fastapi",
+      "model-evaluation"
+    ],
+    "implies": [
+      "docker"
+    ],
+    "related": [
+      {
+        "skillId": "ci-cd",
+        "transfer": 0.2
+      },
+      {
+        "skillId": "observability",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "cpp",
+    "name": "C++",
+    "aliases": [
+      "c++17",
+      "c++20"
+    ],
+    "category": "language",
+    "description": "Compiled multi-paradigm language for high-performance systems, engines, and ML runtimes.",
+    "prerequisites": [
+      "c"
+    ],
+    "implies": [
+      "c"
+    ],
+    "related": [
+      {
+        "skillId": "c",
+        "transfer": 0.4
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "csharp",
+    "name": "C#",
+    "aliases": [
+      "c# .net",
+      "dotnet csharp"
+    ],
+    "category": "language",
+    "description": "Managed object-oriented language on .NET for web APIs, desktop software, and enterprise services.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "java",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "aliases": [
+      "rustlang"
+    ],
+    "category": "language",
+    "description": "Memory-safe systems programming language enforcing ownership and concurrency safety without a garbage collector.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "cpp",
+        "transfer": 0.25
+      },
+      {
+        "skillId": "go",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "kotlin",
+    "name": "Kotlin",
+    "aliases": [],
+    "category": "language",
+    "description": "Concise statically typed JVM language used for Android and modern backend services.",
+    "prerequisites": [
+      "java"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "java",
+        "transfer": 0.45
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "scala",
+    "name": "Scala",
+    "aliases": [],
+    "category": "language",
+    "description": "Functional and object-oriented JVM language used extensively in distributed data processing with Spark.",
+    "prerequisites": [
+      "java"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "java",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "aliases": [
+      "ruby lang"
+    ],
+    "category": "language",
+    "description": "Dynamic object-oriented scripting language known for developer productivity and web apps.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "python",
+        "transfer": 0.2
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "aliases": [
+      "php8"
+    ],
+    "category": "language",
+    "description": "Server-side web scripting language powering dynamic websites and content management platforms.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "javascript",
+        "transfer": 0.1
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "aliases": [
+      "swiftlang"
+    ],
+    "category": "language",
+    "description": "Compiled type-safe language developed by Apple for iOS, macOS, and server-side applications.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "kotlin",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "oop",
+    "name": "Object-Oriented Programming",
+    "aliases": [
+      "object oriented design",
+      "ood"
+    ],
+    "category": "fundamentals",
+    "description": "Software design paradigm organizing code around encapsulation, inheritance, composition, and polymorphism.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "functional-programming",
+    "name": "Functional Programming",
+    "aliases": [
+      "fp programming",
+      "immutability"
+    ],
+    "category": "fundamentals",
+    "description": "Programming style emphasizing pure functions, immutability, higher-order transforms, and declarative pipelines.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "design-patterns",
+    "name": "Software Design Patterns",
+    "aliases": [
+      "gang of four",
+      "gof patterns"
+    ],
+    "category": "fundamentals",
+    "description": "Reusable architectural patterns such as factory, adapter, strategy, observer, and repository.",
+    "prerequisites": [
+      "oop"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "operating-systems",
+    "name": "Operating Systems",
+    "aliases": [
+      "os concepts",
+      "virtual memory"
+    ],
+    "category": "fundamentals",
+    "description": "Processes, threads, virtual memory, scheduling, file systems, and concurrency primitives.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "linux",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "computer-networking",
+    "name": "Computer Networking",
+    "aliases": [
+      "tcp/ip",
+      "dns",
+      "networking"
+    ],
+    "category": "fundamentals",
+    "description": "TCP/IP, DNS, HTTP/HTTPS, TLS, subnets, load balancers, and latency diagnostics.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "agile-scrum",
+    "name": "Agile & Scrum",
+    "aliases": [
+      "scrum",
+      "kanban",
+      "agile methodology"
+    ],
+    "category": "fundamentals",
+    "description": "Iterative software delivery using sprints, backlog refinement, retrospectives, and cross-functional planning.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "technical-writing",
+    "name": "Technical Documentation",
+    "aliases": [
+      "api documentation",
+      "rfc writing"
+    ],
+    "category": "fundamentals",
+    "description": "Writing clear architecture docs, ADRs, READMEs, runbooks, and API guides for engineers and stakeholders.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "code-review",
+    "name": "Code Review & Refactoring",
+    "aliases": [
+      "pull request review",
+      "refactoring"
+    ],
+    "category": "fundamentals",
+    "description": "Reviewing pull requests constructively for correctness, maintainability, security, and clarity.",
+    "prerequisites": [
+      "git"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "sass",
+    "name": "Sass/SCSS",
+    "aliases": [
+      "scss",
+      "sass css"
+    ],
+    "category": "frontend",
+    "description": "CSS preprocessor adding variables, nesting, mixins, and modular stylesheets.",
+    "prerequisites": [
+      "css"
+    ],
+    "implies": [
+      "css"
+    ],
+    "related": [
+      {
+        "skillId": "css",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "webpack-vite",
+    "name": "Bundlers (Vite/Webpack)",
+    "aliases": [
+      "vite",
+      "webpack",
+      "esbuild",
+      "rollup"
+    ],
+    "category": "frontend",
+    "description": "Frontend build tooling for bundling, HMR, tree-shaking, code splitting, and asset optimization.",
+    "prerequisites": [
+      "javascript"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "browser-apis",
+    "name": "Browser Web APIs",
+    "aliases": [
+      "dom api",
+      "web workers",
+      "localstorage"
+    ],
+    "category": "frontend",
+    "description": "Working with DOM, Fetch, Storage, IntersectionObserver, History, and Web Workers.",
+    "prerequisites": [
+      "javascript",
+      "html"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "forms-validation",
+    "name": "Forms & Schema Validation",
+    "aliases": [
+      "zod",
+      "yup",
+      "react hook form",
+      "formik"
+    ],
+    "category": "frontend",
+    "description": "Client-side form state management and runtime validation with clear accessible error feedback.",
+    "prerequisites": [
+      "javascript"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "design-systems",
+    "name": "Design Systems & Component Libraries",
+    "aliases": [
+      "shadcn",
+      "storybook",
+      "radix ui",
+      "component library"
+    ],
+    "category": "frontend",
+    "description": "Reusable token-driven UI primitives with consistent spacing, theming, and accessible states.",
+    "prerequisites": [
+      "html",
+      "css",
+      "web-accessibility"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "pwa",
+    "name": "Progressive Web Apps",
+    "aliases": [
+      "service worker",
+      "progressive web app"
+    ],
+    "category": "frontend",
+    "description": "Offline-capable web apps using service workers, manifests, and installable app experiences.",
+    "prerequisites": [
+      "browser-apis"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "internationalization",
+    "name": "Internationalization (i18n)",
+    "aliases": [
+      "i18n",
+      "localization",
+      "l10n"
+    ],
+    "category": "frontend",
+    "description": "Supporting locales, translations, RTL layouts, and region-aware date/number formatting.",
+    "prerequisites": [
+      "javascript"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "data-visualization-web",
+    "name": "Interactive Web Charting",
+    "aliases": [
+      "recharts",
+      "d3.js",
+      "chart.js",
+      "echarts"
+    ],
+    "category": "frontend",
+    "description": "Rendering responsive, accessible data visualizations in the browser using charting libraries.",
+    "prerequisites": [
+      "javascript"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "data-visualization",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "django",
+    "name": "Django",
+    "aliases": [
+      "django rest framework",
+      "drf"
+    ],
+    "category": "backend",
+    "description": "Batteries-included Python web framework with ORM, admin interface, auth, and security defaults.",
+    "prerequisites": [
+      "python",
+      "rest-apis"
+    ],
+    "implies": [
+      "python"
+    ],
+    "related": [
+      {
+        "skillId": "fastapi",
+        "transfer": 0.3
+      },
+      {
+        "skillId": "flask",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "flask",
+    "name": "Flask",
+    "aliases": [
+      "flask api"
+    ],
+    "category": "backend",
+    "description": "Lightweight Python microframework for building simple HTTP APIs and web applications.",
+    "prerequisites": [
+      "python",
+      "rest-apis"
+    ],
+    "implies": [
+      "python"
+    ],
+    "related": [
+      {
+        "skillId": "fastapi",
+        "transfer": 0.3
+      },
+      {
+        "skillId": "django",
+        "transfer": 0.3
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "nestjs",
+    "name": "NestJS",
+    "aliases": [
+      "nest.js"
+    ],
+    "category": "backend",
+    "description": "Structured TypeScript Node.js backend framework with dependency injection and modular architecture.",
+    "prerequisites": [
+      "nodejs",
+      "typescript",
+      "rest-apis"
+    ],
+    "implies": [
+      "nodejs",
+      "typescript"
+    ],
+    "related": [
+      {
+        "skillId": "express",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "dotnet-core",
+    "name": "ASP.NET Core",
+    "aliases": [
+      "asp.net",
+      "aspnet core"
+    ],
+    "category": "backend",
+    "description": "Cross-platform C# framework for high-throughput web APIs, middleware, and microservices.",
+    "prerequisites": [
+      "csharp",
+      "rest-apis"
+    ],
+    "implies": [
+      "csharp"
+    ],
+    "related": [
+      {
+        "skillId": "spring-boot",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "grpc",
+    "name": "gRPC & Protocol Buffers",
+    "aliases": [
+      "protobuf",
+      "protocol buffers"
+    ],
+    "category": "backend",
+    "description": "High-performance typed RPC framework using HTTP/2 and protobuf binary serialization.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "rest-apis",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "websockets",
+    "name": "WebSockets & Real-Time APIs",
+    "aliases": [
+      "socket.io",
+      "sse",
+      "server-sent events"
+    ],
+    "category": "backend",
+    "description": "Bidirectional persistent browser-server messaging for chat, live feeds, and collaborative apps.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "message-queues",
+    "name": "Message Queues & Streaming",
+    "aliases": [
+      "kafka",
+      "apache kafka",
+      "rabbitmq",
+      "sqs",
+      "event-driven"
+    ],
+    "category": "backend",
+    "description": "Decoupling asynchronous workloads using RabbitMQ, SQS, or Apache Kafka event streams.",
+    "prerequisites": [
+      "system-design"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "microservices",
+    "name": "Microservices Architecture",
+    "aliases": [
+      "service mesh",
+      "api gateway"
+    ],
+    "category": "backend",
+    "description": "Decomposing domains into independently deployable services with clear contracts and fault isolation.",
+    "prerequisites": [
+      "system-design",
+      "rest-apis",
+      "docker"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "system-design",
+        "transfer": 0.3
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "api-rate-limiting",
+    "name": "Rate Limiting & Resilience",
+    "aliases": [
+      "circuit breaker",
+      "backpressure",
+      "idempotency"
+    ],
+    "category": "backend",
+    "description": "Protecting APIs with token-bucket rate limits, timeouts, circuit breakers, and bounded retries.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "openapi",
+    "name": "OpenAPI / Swagger",
+    "aliases": [
+      "swagger",
+      "openapi 3"
+    ],
+    "category": "backend",
+    "description": "Machine-readable REST API specifications enabling contract validation, docs, and client codegen.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "orm-tools",
+    "name": "ORMs & Query Builders",
+    "aliases": [
+      "prisma",
+      "sqlalchemy",
+      "typeorm",
+      "sequelize"
+    ],
+    "category": "backend",
+    "description": "Mapping relational/document schemas to typed models with migrations and parameterized queries.",
+    "prerequisites": [
+      "sql"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "serverless",
+    "name": "Serverless Functions",
+    "aliases": [
+      "aws lambda",
+      "cloud functions",
+      "serverless architecture"
+    ],
+    "category": "devops-cloud",
+    "description": "Deploying event-driven compute functions with managed scaling such as AWS Lambda or Cloudflare Workers.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite",
+    "aliases": [],
+    "category": "database",
+    "description": "Lightweight embedded relational database ideal for local apps, testing, and edge deployments.",
+    "prerequisites": [
+      "sql"
+    ],
+    "implies": [
+      "sql"
+    ],
+    "related": [
+      {
+        "skillId": "postgresql",
+        "transfer": 0.3
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "elasticsearch",
+    "name": "Elasticsearch / OpenSearch",
+    "aliases": [
+      "opensearch",
+      "elastic stack",
+      "elk"
+    ],
+    "category": "database",
+    "description": "Distributed full-text search and log analytics engine built on inverted indexes.",
+    "prerequisites": [
+      "rest-apis"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "cassandra",
+    "name": "Apache Cassandra",
+    "aliases": [
+      "wide-column store",
+      "scylla"
+    ],
+    "category": "database",
+    "description": "Distributed wide-column NoSQL store engineered for high write throughput and fault tolerance.",
+    "prerequisites": [
+      "distributed-data"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "dynamodb",
+    "name": "Amazon DynamoDB",
+    "aliases": [
+      "dynamo db"
+    ],
+    "category": "database",
+    "description": "Fully managed serverless key-value and document NoSQL database on AWS.",
+    "prerequisites": [
+      "mongodb"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "mongodb",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "data-modeling",
+    "name": "Database & Data Modeling",
+    "aliases": [
+      "erd",
+      "schema design",
+      "dimensional modeling",
+      "star schema"
+    ],
+    "category": "database",
+    "description": "Entity-relationship modeling, normalization, star/snowflake schemas, and indexing trade-offs.",
+    "prerequisites": [
+      "sql"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "vector-databases",
+    "name": "Vector Databases",
+    "aliases": [
+      "pgvector",
+      "pinecone",
+      "qdrant",
+      "milvus",
+      "faiss"
+    ],
+    "category": "database",
+    "description": "Storing and indexing dense embeddings for approximate nearest-neighbor semantic retrieval.",
+    "prerequisites": [
+      "transformers-embeddings"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "database-migrations",
+    "name": "Database Migrations",
+    "aliases": [
+      "alembic",
+      "flyway",
+      "liquibase"
+    ],
+    "category": "database",
+    "description": "Version-controlling schema changes safely across environments with rollback support.",
+    "prerequisites": [
+      "sql"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "acid-transactions",
+    "name": "Transactions & Concurrency",
+    "aliases": [
+      "mvcc",
+      "database transactions",
+      "isolation levels"
+    ],
+    "category": "database",
+    "description": "Isolation levels, locks, MVCC, deadlocks, and ACID guarantees for consistent writes.",
+    "prerequisites": [
+      "sql"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "calculus",
+    "name": "Calculus & Optimization",
+    "aliases": [
+      "gradient descent",
+      "multivariable calculus"
+    ],
+    "category": "data",
+    "description": "Derivatives, gradients, chain rule, and convex optimization underpinning ML training.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "linear-algebra",
+        "transfer": 0.15
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "exploratory-data-analysis",
+    "name": "Exploratory Data Analysis",
+    "aliases": [
+      "eda",
+      "data profiling"
+    ],
+    "category": "data",
+    "description": "Summarizing distributions, correlations, anomalies, and hypotheses from raw datasets.",
+    "prerequisites": [
+      "pandas",
+      "statistics"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "data-visualization",
+    "name": "Data Visualization",
+    "aliases": [
+      "matplotlib",
+      "seaborn",
+      "plotly"
+    ],
+    "category": "data",
+    "description": "Communicating quantitative insights clearly with charts, scales, annotations, and visual hierarchy.",
+    "prerequisites": [
+      "pandas"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "bi-dashboards",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "bi-dashboards",
+    "name": "BI & Reporting Dashboards",
+    "aliases": [
+      "tableau",
+      "power bi",
+      "powerbi",
+      "looker",
+      "superset"
+    ],
+    "category": "data",
+    "description": "Building executive KPI dashboards and self-serve reports in Tableau, Power BI, or Looker.",
+    "prerequisites": [
+      "sql",
+      "data-visualization"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "excel-spreadsheets",
+    "name": "Excel & Spreadsheets",
+    "aliases": [
+      "microsoft excel",
+      "google sheets",
+      "pivot tables",
+      "vlookup"
+    ],
+    "category": "data",
+    "description": "Pivot tables, lookups, formulas, conditional formatting, and business data reconciliation.",
+    "prerequisites": [],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "ab-testing",
+    "name": "A/B Testing & Experimentation",
+    "aliases": [
+      "experiment design",
+      "online experiments",
+      "statistical power"
+    ],
+    "category": "data",
+    "description": "Designing randomized experiments, sample-size power checks, guardrails, and significance tests.",
+    "prerequisites": [
+      "statistics"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "time-series",
+    "name": "Time-Series Analysis",
+    "aliases": [
+      "arima",
+      "forecasting",
+      "seasonality"
+    ],
+    "category": "data",
+    "description": "Forecasting trends, seasonality, autocorrelation, and anomaly detection over temporal data.",
+    "prerequisites": [
+      "statistics",
+      "pandas"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "storytelling-data",
+    "name": "Data Storytelling & KPIs",
+    "aliases": [
+      "business metrics",
+      "stakeholder communication",
+      "kpi design"
+    ],
+    "category": "data",
+    "description": "Translating analytical findings into clear business metrics, trade-offs, and actionable recommendations.",
+    "prerequisites": [
+      "exploratory-data-analysis"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "causal-inference",
+    "name": "Causal Inference",
+    "aliases": [
+      "uplift modeling",
+      "difference in differences"
+    ],
+    "category": "data",
+    "description": "Distinguishing causation from correlation using DAGs, difference-in-differences, and propensity scoring.",
+    "prerequisites": [
+      "statistics",
+      "ab-testing"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "bayesian-modeling",
+    "name": "Bayesian Modeling",
+    "aliases": [
+      "mcmc",
+      "pymc",
+      "bayesian inference"
+    ],
+    "category": "data",
+    "description": "Probabilistic inference using priors, posteriors, credible intervals, and MCMC sampling.",
+    "prerequisites": [
+      "statistics"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "sql-analytics",
+    "name": "Advanced Analytical SQL",
+    "aliases": [
+      "window functions",
+      "cte",
+      "query tuning"
+    ],
+    "category": "data",
+    "description": "Window functions, CTEs, cohort analysis, percentiles, and query execution plans.",
+    "prerequisites": [
+      "sql"
+    ],
+    "implies": [
+      "sql"
+    ],
+    "related": [
+      {
+        "skillId": "sql",
+        "transfer": 0.45
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "etl-elt",
+    "name": "ETL / ELT Pipelines",
+    "aliases": [
+      "etl",
+      "elt",
+      "data pipelines"
+    ],
+    "category": "data-eng",
+    "description": "Extracting, validating, transforming, and loading analytical data reliably across batch and streaming sources.",
+    "prerequisites": [
+      "sql",
+      "python"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "apache-airflow",
+    "name": "Workflow Orchestration (Airflow)",
+    "aliases": [
+      "airflow",
+      "prefect",
+      "dagster"
+    ],
+    "category": "data-eng",
+    "description": "Scheduling, retrying, backfilling, and monitoring DAG-based data pipelines.",
+    "prerequisites": [
+      "python",
+      "etl-elt"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "dbt",
+    "name": "Analytics Engineering (dbt)",
+    "aliases": [
+      "data build tool",
+      "dbt core"
+    ],
+    "category": "data-eng",
+    "description": "Modular version-controlled SQL transformations with lineage graphs, docs, and data quality tests.",
+    "prerequisites": [
+      "sql",
+      "data-modeling"
+    ],
+    "implies": [
+      "sql"
+    ],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "apache-spark",
+    "name": "Apache Spark",
+    "aliases": [
+      "pyspark",
+      "spark sql"
+    ],
+    "category": "data-eng",
+    "description": "Distributed cluster engine for large-scale batch and streaming data processing with PySpark or Scala.",
+    "prerequisites": [
+      "python",
+      "sql"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "data-warehousing",
+    "name": "Data Warehousing",
+    "aliases": [
+      "snowflake",
+      "bigquery",
+      "redshift",
+      "data warehouse"
+    ],
+    "category": "data-eng",
+    "description": "Cloud analytical warehouses such as Snowflake, BigQuery, or Redshift with partitioning and clustering.",
+    "prerequisites": [
+      "sql",
+      "data-modeling"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "data-lakes",
+    "name": "Data Lakes & Lakehouse",
+    "aliases": [
+      "parquet",
+      "delta lake",
+      "apache iceberg",
+      "lakehouse"
+    ],
+    "category": "data-eng",
+    "description": "Object storage tables using Apache Parquet, Iceberg, or Delta Lake with schema evolution.",
+    "prerequisites": [
+      "data-warehousing"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "data-quality",
+    "name": "Data Quality & Contracts",
+    "aliases": [
+      "great expectations",
+      "data validation",
+      "data contracts"
+    ],
+    "category": "data-eng",
+    "description": "Automated schema checks, freshness alerts, null thresholds, and anomaly tests across pipelines.",
+    "prerequisites": [
+      "etl-elt"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "distributed-data",
+    "name": "Distributed Data Processing",
+    "aliases": [
+      "stream processing",
+      "apache flink",
+      "batch processing"
+    ],
+    "category": "data-eng",
+    "description": "Partitioning, shuffling, idempotency, late-arriving data, and exactly-once semantics.",
+    "prerequisites": [
+      "system-design"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "data-governance",
+    "name": "Data Governance & Lineage",
+    "aliases": [
+      "data lineage",
+      "data catalog",
+      "gdpr compliance"
+    ],
+    "category": "data-eng",
+    "description": "Cataloging datasets, access policies, PII masking, retention schedules, and audit lineage.",
+    "prerequisites": [
+      "data-warehousing"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "computer-vision",
+    "name": "Computer Vision",
+    "aliases": [
+      "opencv",
+      "image classification",
+      "object detection",
+      "cnn"
+    ],
+    "category": "ml-ai",
+    "description": "Image classification, object detection, segmentation, and vision representation models.",
+    "prerequisites": [
+      "deep-learning",
+      "numpy"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "llm-engineering",
+    "name": "LLM Application Engineering",
+    "aliases": [
+      "rag",
+      "retrieval augmented generation",
+      "prompt engineering"
+    ],
+    "category": "ml-ai",
+    "description": "Integrating large language models with structured prompts, guardrails, citations, and deterministic evaluation.",
+    "prerequisites": [
+      "transformers-embeddings"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "recommendation-systems",
+    "name": "Recommendation Systems",
+    "aliases": [
+      "recsys",
+      "collaborative filtering",
+      "ranking models"
+    ],
+    "category": "ml-ai",
+    "description": "Content-based, collaborative filtering, and hybrid ranking models with offline MRR/NDCG evaluation.",
+    "prerequisites": [
+      "machine-learning",
+      "linear-algebra"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "hyperparameter-tuning",
+    "name": "Hyperparameter Optimization",
+    "aliases": [
+      "optuna",
+      "grid search",
+      "hyperparameter search"
+    ],
+    "category": "ml-ai",
+    "description": "Systematic model selection with grid/random search, Optuna Bayesian tuning, and nested CV.",
+    "prerequisites": [
+      "scikit-learn",
+      "model-evaluation"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "model-explainability",
+    "name": "Model Explainability (XAI)",
+    "aliases": [
+      "shap",
+      "lime",
+      "explainable ai",
+      "xai"
+    ],
+    "category": "ml-ai",
+    "description": "Interpreting model predictions via feature attributions, SHAP values, partial dependence, and slice checks.",
+    "prerequisites": [
+      "machine-learning",
+      "model-evaluation"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "mlflow",
+    "name": "Experiment Tracking (MLflow)",
+    "aliases": [
+      "weights and biases",
+      "wandb",
+      "model registry"
+    ],
+    "category": "ml-ai",
+    "description": "Logging parameters, metrics, artifacts, and versioned model registries across training runs.",
+    "prerequisites": [
+      "machine-learning"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "feature-stores",
+    "name": "Feature Stores",
+    "aliases": [
+      "feast",
+      "online feature store"
+    ],
+    "category": "ml-ai",
+    "description": "Managing consistent offline training and online serving ML features without training-serving skew.",
+    "prerequisites": [
+      "data-preprocessing",
+      "mlops-basics"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "data-drift-monitoring",
+    "name": "Model & Data Drift Monitoring",
+    "aliases": [
+      "evidently",
+      "drift detection",
+      "model drift"
+    ],
+    "category": "ml-ai",
+    "description": "Detecting distribution shifts, calibration decay, and performance regressions on live predictions.",
+    "prerequisites": [
+      "mlops-basics",
+      "statistics"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "model-optimization",
+    "name": "Inference Optimization",
+    "aliases": [
+      "onnx",
+      "quantization",
+      "tensorrt",
+      "torchscript"
+    ],
+    "category": "ml-ai",
+    "description": "Quantization, pruning, batching, ONNX export, and CPU/GPU latency-memory tuning.",
+    "prerequisites": [
+      "deep-learning"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "responsible-ai",
+    "name": "AI Fairness & Bias Auditing",
+    "aliases": [
+      "ai ethics",
+      "algorithmic fairness",
+      "bias audit"
+    ],
+    "category": "ml-ai",
+    "description": "Auditing invariance across sensitive attributes, documenting limitations, and preventing harmful automation.",
+    "prerequisites": [
+      "model-evaluation"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "kubeflow-pipelines",
+    "name": "ML Pipeline Automation",
+    "aliases": [
+      "kubeflow",
+      "sagemaker pipelines",
+      "zenml"
+    ],
+    "category": "ml-ai",
+    "description": "Automating repeatable data prep, training, validation, and rollout gates as containerized pipelines.",
+    "prerequisites": [
+      "docker",
+      "mlops-basics"
+    ],
+    "implies": [
+      "docker"
+    ],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "dvc",
+    "name": "Data & Model Versioning (DVC)",
+    "aliases": [
+      "data version control"
+    ],
+    "category": "ml-ai",
+    "description": "Tracking large dataset and model artifacts alongside Git commits for reproducible experiments.",
+    "prerequisites": [
+      "git",
+      "mlops-basics"
+    ],
+    "implies": [
+      "git"
+    ],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "xgboost-lightgbm",
+    "name": "Gradient Boosted Trees",
+    "aliases": [
+      "xgboost",
+      "lightgbm",
+      "catboost",
+      "gbdt"
+    ],
+    "category": "ml-ai",
+    "description": "High-performing tabular ensemble algorithms including XGBoost, LightGBM, and CatBoost.",
+    "prerequisites": [
+      "machine-learning",
+      "scikit-learn"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes",
+    "aliases": [
+      "k8s",
+      "helm",
+      "kubectl"
+    ],
+    "category": "devops-cloud",
+    "description": "Container orchestration covering deployments, services, ingress, HPA autoscaling, and RBAC.",
+    "prerequisites": [
+      "docker",
+      "linux"
+    ],
+    "implies": [
+      "docker"
+    ],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "terraform",
+    "name": "Infrastructure as Code (Terraform)",
+    "aliases": [
+      "iac",
+      "opentofu",
+      "pulumi",
+      "cloudformation"
+    ],
+    "category": "devops-cloud",
+    "description": "Declarative provisioning and state management of cloud networks, databases, and clusters.",
+    "prerequisites": [
+      "linux",
+      "git"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "aws",
+    "name": "AWS Cloud",
+    "aliases": [
+      "amazon web services",
+      "ec2",
+      "s3",
+      "iam aws"
+    ],
+    "category": "devops-cloud",
+    "description": "Core Amazon Web Services including IAM, VPC, EC2, S3, RDS, ECS/EKS, and CloudWatch.",
+    "prerequisites": [
+      "computer-networking",
+      "linux"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "gcp",
+        "transfer": 0.35
+      },
+      {
+        "skillId": "azure",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "gcp",
+    "name": "Google Cloud (GCP)",
+    "aliases": [
+      "google cloud platform",
+      "cloud run",
+      "gke"
+    ],
+    "category": "devops-cloud",
+    "description": "Google Cloud services including IAM, Compute Engine, Cloud Run, GCS, GKE, and BigQuery.",
+    "prerequisites": [
+      "computer-networking",
+      "linux"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "aws",
+        "transfer": 0.35
+      },
+      {
+        "skillId": "azure",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "azure",
+    "name": "Microsoft Azure",
+    "aliases": [
+      "azure cloud",
+      "aks"
+    ],
+    "category": "devops-cloud",
+    "description": "Azure cloud platform including Entra ID, App Service, AKS, Blob Storage, and Azure Monitor.",
+    "prerequisites": [
+      "computer-networking",
+      "linux"
+    ],
+    "implies": [],
+    "related": [
+      {
+        "skillId": "aws",
+        "transfer": 0.35
+      },
+      {
+        "skillId": "gcp",
+        "transfer": 0.35
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "nginx-reverse-proxy",
+    "name": "Reverse Proxies & Load Balancing",
+    "aliases": [
+      "nginx",
+      "haproxy",
+      "caddy",
+      "load balancer"
+    ],
+    "category": "devops-cloud",
+    "description": "Routing HTTP traffic, TLS termination, compression, and health-checked upstreams with Nginx/Caddy.",
+    "prerequisites": [
+      "computer-networking",
+      "linux"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "grafana",
+    "name": "Metrics Dashboards (Grafana)",
+    "aliases": [
+      "grafana dashboards",
+      "slo",
+      "sli",
+      "alertmanager"
+    ],
+    "category": "devops-cloud",
+    "description": "Visualizing SLIs/SLOs, latency percentiles, CPU/memory, and error budgets with Grafana and alerting.",
+    "prerequisites": [
+      "observability"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "incident-response",
+    "name": "Incident Response & SRE",
+    "aliases": [
+      "sre",
+      "postmortem",
+      "on-call"
+    ],
+    "category": "devops-cloud",
+    "description": "On-call triage, runbooks, blameless postmortems, root-cause analysis, and reliability engineering.",
+    "prerequisites": [
+      "observability"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "secrets-management",
+    "name": "Secrets Management",
+    "aliases": [
+      "hashicorp vault",
+      "kms",
+      "secrets rotation"
+    ],
+    "category": "devops-cloud",
+    "description": "Storing and rotating credentials securely via Vault, AWS Secrets Manager, or KMS without repo commits.",
+    "prerequisites": [
+      "web-security"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "ansible",
+    "name": "Configuration Management (Ansible)",
+    "aliases": [
+      "configuration management",
+      "chef",
+      "puppet"
+    ],
+    "category": "devops-cloud",
+    "description": "Automating repeatable host configuration, patching, and service setups over SSH.",
+    "prerequisites": [
+      "linux"
+    ],
+    "implies": [
+      "linux"
+    ],
+    "related": [
+      {
+        "skillId": "terraform",
+        "transfer": 0.25
+      }
+    ],
+    "ambiguous": false
+  },
+  {
+    "id": "cost-optimization",
+    "name": "Cloud Cost Optimization (FinOps)",
+    "aliases": [
+      "finops",
+      "rightsizing"
+    ],
+    "category": "devops-cloud",
+    "description": "Right-sizing compute/memory, autoscaling, spot capacity, and storage lifecycle policies.",
+    "prerequisites": [
+      "aws"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "chaos-engineering",
+    "name": "Backup, DR & Resilience Testing",
+    "aliases": [
+      "disaster recovery",
+      "chaos testing"
+    ],
+    "category": "devops-cloud",
+    "description": "Automated backups, restore drills, RPO/RTO planning, and failover resilience testing.",
+    "prerequisites": [
+      "system-design"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "threat-modeling",
+    "name": "Threat Modeling",
+    "aliases": [
+      "stride",
+      "security architecture"
+    ],
+    "category": "security",
+    "description": "Systematically identifying attack surfaces, trust boundaries, STRIDE threats, and mitigations.",
+    "prerequisites": [
+      "web-security"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "iam-least-privilege",
+    "name": "IAM & Least Privilege",
+    "aliases": [
+      "least privilege",
+      "zero trust",
+      "iam policies"
+    ],
+    "category": "security",
+    "description": "Designing minimal permissions, service roles, key rotation, and zero-trust access boundaries.",
+    "prerequisites": [
+      "authentication",
+      "web-security"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "tls-cryptography",
+    "name": "TLS & Applied Cryptography",
+    "aliases": [
+      "https",
+      "tls",
+      "ssl",
+      "hashing",
+      "encryption"
+    ],
+    "category": "security",
+    "description": "Symmetric/asymmetric encryption, password hashing (Argon2/bcrypt), signing, and HTTPS/TLS certificates.",
+    "prerequisites": [
+      "computer-networking"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "sast-dast",
+    "name": "SAST / DAST & Dependency Scanning",
+    "aliases": [
+      "dependabot",
+      "trivy",
+      "semgrep",
+      "sonarqube",
+      "devsecops"
+    ],
+    "category": "security",
+    "description": "Automating static code security analysis, container CVEs, and dependency audits inside CI.",
+    "prerequisites": [
+      "ci-cd",
+      "web-security"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "siem-logging",
+    "name": "Security Auditing & SIEM",
+    "aliases": [
+      "siem",
+      "audit logging",
+      "soc"
+    ],
+    "category": "security",
+    "description": "Collecting tamper-evident audit logs, detecting anomalous access, and investigating alerts.",
+    "prerequisites": [
+      "observability",
+      "web-security"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "container-security",
+    "name": "Container & Supply-Chain Security",
+    "aliases": [
+      "sbom",
+      "non-root container",
+      "docker security"
+    ],
+    "category": "security",
+    "description": "Non-root images, minimal base layers, SBOM generation, image signing, and runtime hardening.",
+    "prerequisites": [
+      "docker",
+      "web-security"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "network-security",
+    "name": "Network Security & Firewalls",
+    "aliases": [
+      "waf",
+      "firewall",
+      "security groups",
+      "vpc"
+    ],
+    "category": "security",
+    "description": "VPC segmentation, security groups, WAF rules, private subnets, and egress controls.",
+    "prerequisites": [
+      "computer-networking",
+      "web-security"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "privacy-engineering",
+    "name": "Privacy Engineering",
+    "aliases": [
+      "data privacy",
+      "pii redaction",
+      "consent management"
+    ],
+    "category": "security",
+    "description": "Data minimization, consent gates, PII redaction, export/deletion workflows, and retention limits.",
+    "prerequisites": [
+      "web-security"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "load-testing",
+    "name": "Load & Performance Testing",
+    "aliases": [
+      "k6",
+      "locust",
+      "jmeter",
+      "benchmarking"
+    ],
+    "category": "testing-quality",
+    "description": "Benchmarking p50/p95/p99 latency, throughput, and memory headroom under realistic concurrency.",
+    "prerequisites": [
+      "automated-testing",
+      "observability"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "contract-testing",
+    "name": "API Contract Testing",
+    "aliases": [
+      "pact",
+      "schema testing"
+    ],
+    "category": "testing-quality",
+    "description": "Verifying cross-service request/response schemas stay synchronized via OpenAPI or Pact tests.",
+    "prerequisites": [
+      "openapi",
+      "automated-testing"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "tdd",
+    "name": "Test-Driven Development",
+    "aliases": [
+      "test driven development"
+    ],
+    "category": "testing-quality",
+    "description": "Red-green-refactor workflow writing focused failing tests before implementing minimal code.",
+    "prerequisites": [
+      "automated-testing"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "property-testing",
+    "name": "Property-Based Testing",
+    "aliases": [
+      "hypothesis",
+      "invariance testing"
+    ],
+    "category": "testing-quality",
+    "description": "Asserting invariants like DAG ordering, monotonicity, and fairness across generated inputs.",
+    "prerequisites": [
+      "automated-testing"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  },
+  {
+    "id": "debugging-profiling",
+    "name": "Debugging & Profiling",
+    "aliases": [
+      "profiling",
+      "memory profiling",
+      "debugger"
+    ],
+    "category": "testing-quality",
+    "description": "Diagnosing CPU bottlenecks, memory leaks, race conditions, and crashes with structured profilers.",
+    "prerequisites": [
+      "operating-systems"
+    ],
+    "implies": [],
+    "related": [],
+    "ambiguous": false
+  }
+]

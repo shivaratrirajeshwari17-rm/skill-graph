@@ -1,0 +1,641 @@
+{
+  "datasetVersion": "1.0.0",
+  "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+  "corpus": {
+    "total": 36,
+    "dev": 18,
+    "test": 18
+  },
+  "selectedThreshold": 0.65,
+  "parsing": {
+    "totalResumes": 36,
+    "parseFailures": 0,
+    "failureRate": 0.0,
+    "failures": [],
+    "sectionDetection": {
+      "tp": 105,
+      "fp": 36,
+      "fn": 0,
+      "precision": 0.7447,
+      "recall": 1.0,
+      "f1": 0.8537
+    },
+    "layoutAccuracy": 1.0,
+    "layoutCorrect": 36,
+    "layoutTotal": 36
+  },
+  "devSweep": [
+    {
+      "threshold": 0.35,
+      "suggested": {
+        "tp": 6,
+        "fp": 113,
+        "fn": 1,
+        "precision": 0.0504,
+        "recall": 0.8571,
+        "f1": 0.0952
+      },
+      "full_three_tier": {
+        "tp": 162,
+        "fp": 113,
+        "fn": 2,
+        "precision": 0.5891,
+        "recall": 0.9878,
+        "f1": 0.738
+      }
+    },
+    {
+      "threshold": 0.4,
+      "suggested": {
+        "tp": 6,
+        "fp": 74,
+        "fn": 1,
+        "precision": 0.075,
+        "recall": 0.8571,
+        "f1": 0.1379
+      },
+      "full_three_tier": {
+        "tp": 161,
+        "fp": 75,
+        "fn": 3,
+        "precision": 0.6822,
+        "recall": 0.9817,
+        "f1": 0.805
+      }
+    },
+    {
+      "threshold": 0.45,
+      "suggested": {
+        "tp": 6,
+        "fp": 48,
+        "fn": 1,
+        "precision": 0.1111,
+        "recall": 0.8571,
+        "f1": 0.1967
+      },
+      "full_three_tier": {
+        "tp": 160,
+        "fp": 50,
+        "fn": 4,
+        "precision": 0.7619,
+        "recall": 0.9756,
+        "f1": 0.8556
+      }
+    },
+    {
+      "threshold": 0.5,
+      "suggested": {
+        "tp": 5,
+        "fp": 28,
+        "fn": 2,
+        "precision": 0.1515,
+        "recall": 0.7143,
+        "f1": 0.25
+      },
+      "full_three_tier": {
+        "tp": 159,
+        "fp": 30,
+        "fn": 5,
+        "precision": 0.8413,
+        "recall": 0.9695,
+        "f1": 0.9008
+      }
+    },
+    {
+      "threshold": 0.55,
+      "suggested": {
+        "tp": 4,
+        "fp": 17,
+        "fn": 3,
+        "precision": 0.1905,
+        "recall": 0.5714,
+        "f1": 0.2857
+      },
+      "full_three_tier": {
+        "tp": 158,
+        "fp": 19,
+        "fn": 6,
+        "precision": 0.8927,
+        "recall": 0.9634,
+        "f1": 0.9267
+      }
+    },
+    {
+      "threshold": 0.6,
+      "suggested": {
+        "tp": 0,
+        "fp": 6,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "full_three_tier": {
+        "tp": 154,
+        "fp": 8,
+        "fn": 10,
+        "precision": 0.9506,
+        "recall": 0.939,
+        "f1": 0.9448
+      }
+    },
+    {
+      "threshold": 0.65,
+      "suggested": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "full_three_tier": {
+        "tp": 153,
+        "fp": 5,
+        "fn": 11,
+        "precision": 0.9684,
+        "recall": 0.9329,
+        "f1": 0.9503
+      }
+    }
+  ],
+  "devResultsAtSelectedThreshold": {
+    "ablation": {
+      "exact_keywords": {
+        "tp": 84,
+        "fp": 7,
+        "fn": 80,
+        "precision": 0.9231,
+        "recall": 0.5122,
+        "f1": 0.6588
+      },
+      "phrasematcher_aliases": {
+        "tp": 131,
+        "fp": 3,
+        "fn": 33,
+        "precision": 0.9776,
+        "recall": 0.7988,
+        "f1": 0.8792
+      },
+      "phrasematcher_plus_inferred": {
+        "tp": 153,
+        "fp": 3,
+        "fn": 11,
+        "precision": 0.9808,
+        "recall": 0.9329,
+        "f1": 0.9563
+      },
+      "full_three_tier": {
+        "tp": 153,
+        "fp": 5,
+        "fn": 11,
+        "precision": 0.9684,
+        "recall": 0.9329,
+        "f1": 0.9503
+      }
+    },
+    "byTier": {
+      "explicit": {
+        "tp": 123,
+        "fp": 11,
+        "fn": 7,
+        "precision": 0.9179,
+        "recall": 0.9462,
+        "f1": 0.9318
+      },
+      "inferred": {
+        "tp": 19,
+        "fp": 3,
+        "fn": 8,
+        "precision": 0.8636,
+        "recall": 0.7037,
+        "f1": 0.7755
+      },
+      "suggested": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "trapExclusion": {
+      "trapsTotal": 8,
+      "trapsLeaked": 0,
+      "exclusionRate": 1.0
+    },
+    "errors": [
+      {
+        "id": "res-dev-02",
+        "layout": "two_col_even",
+        "falsePositives": [],
+        "falseNegatives": [
+          "responsive-design"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [
+          "automated-testing"
+        ],
+        "suggestedFP": [],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-dev-04",
+        "layout": "two_col_sidebar",
+        "falsePositives": [],
+        "falseNegatives": [
+          "ci-cd"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [
+          "git"
+        ],
+        "suggestedFP": [],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-dev-06",
+        "layout": "single_compact",
+        "falsePositives": [],
+        "falseNegatives": [
+          "linux"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-dev-07",
+        "layout": "two_col_even",
+        "falsePositives": [
+          "system-design"
+        ],
+        "falseNegatives": [],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [
+          "system-design"
+        ],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-dev-08",
+        "layout": "single_classic",
+        "falsePositives": [],
+        "falseNegatives": [
+          "statistics"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [
+          "machine-learning"
+        ],
+        "suggestedFP": [],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-dev-11",
+        "layout": "single_compact",
+        "falsePositives": [],
+        "falseNegatives": [
+          "caching"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": [
+          "caching"
+        ]
+      },
+      {
+        "id": "res-dev-12",
+        "layout": "single_classic",
+        "falsePositives": [
+          "data-drift-monitoring",
+          "nlp"
+        ],
+        "falseNegatives": [
+          "machine-learning",
+          "transformers-embeddings"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [
+          "mlops-basics",
+          "nlp"
+        ],
+        "suggestedFP": [
+          "data-drift-monitoring"
+        ],
+        "suggestedFN": [
+          "mlops-basics",
+          "transformers-embeddings"
+        ]
+      },
+      {
+        "id": "res-dev-13",
+        "layout": "two_col_even",
+        "falsePositives": [
+          "cpp"
+        ],
+        "falseNegatives": [],
+        "trapsLeaked": [],
+        "explicitFP": [
+          "cpp"
+        ],
+        "suggestedFP": [],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-dev-15",
+        "layout": "two_col_sidebar",
+        "falsePositives": [],
+        "falseNegatives": [
+          "responsive-design"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": [
+          "responsive-design"
+        ]
+      },
+      {
+        "id": "res-dev-16",
+        "layout": "single_compact",
+        "falsePositives": [
+          "linear-algebra"
+        ],
+        "falseNegatives": [
+          "data-structures-algorithms"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [
+          "linear-algebra",
+          "machine-learning"
+        ],
+        "suggestedFP": [],
+        "suggestedFN": [
+          "data-structures-algorithms"
+        ]
+      },
+      {
+        "id": "res-dev-17",
+        "layout": "single_classic",
+        "falsePositives": [],
+        "falseNegatives": [
+          "system-design"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": [
+          "system-design"
+        ]
+      },
+      {
+        "id": "res-dev-18",
+        "layout": "two_col_even",
+        "falsePositives": [],
+        "falseNegatives": [
+          "web-accessibility"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": [
+          "web-accessibility"
+        ]
+      }
+    ]
+  },
+  "testResults": {
+    "ablation": {
+      "exact_keywords": {
+        "tp": 91,
+        "fp": 9,
+        "fn": 79,
+        "precision": 0.91,
+        "recall": 0.5353,
+        "f1": 0.6741
+      },
+      "phrasematcher_aliases": {
+        "tp": 129,
+        "fp": 2,
+        "fn": 41,
+        "precision": 0.9847,
+        "recall": 0.7588,
+        "f1": 0.8571
+      },
+      "phrasematcher_plus_inferred": {
+        "tp": 159,
+        "fp": 2,
+        "fn": 11,
+        "precision": 0.9876,
+        "recall": 0.9353,
+        "f1": 0.9607
+      },
+      "full_three_tier": {
+        "tp": 161,
+        "fp": 6,
+        "fn": 9,
+        "precision": 0.9641,
+        "recall": 0.9471,
+        "f1": 0.9555
+      }
+    },
+    "byTier": {
+      "explicit": {
+        "tp": 126,
+        "fp": 5,
+        "fn": 6,
+        "precision": 0.9618,
+        "recall": 0.9545,
+        "f1": 0.9582
+      },
+      "inferred": {
+        "tp": 29,
+        "fp": 1,
+        "fn": 3,
+        "precision": 0.9667,
+        "recall": 0.9062,
+        "f1": 0.9355
+      },
+      "suggested": {
+        "tp": 2,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.3333,
+        "recall": 0.3333,
+        "f1": 0.3333
+      }
+    },
+    "trapExclusion": {
+      "trapsTotal": 12,
+      "trapsLeaked": 0,
+      "exclusionRate": 1.0
+    },
+    "errors": [
+      {
+        "id": "res-test-05",
+        "layout": "single_classic",
+        "falsePositives": [],
+        "falseNegatives": [
+          "automated-testing"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-test-07",
+        "layout": "single_classic",
+        "falsePositives": [
+          "machine-learning",
+          "pandas"
+        ],
+        "falseNegatives": [],
+        "trapsLeaked": [],
+        "explicitFP": [
+          "machine-learning"
+        ],
+        "suggestedFP": [
+          "pandas"
+        ],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-test-08",
+        "layout": "single_compact",
+        "falsePositives": [
+          "model-evaluation"
+        ],
+        "falseNegatives": [],
+        "trapsLeaked": [],
+        "explicitFP": [
+          "model-evaluation"
+        ],
+        "suggestedFP": [],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-test-09",
+        "layout": "single_classic",
+        "falsePositives": [],
+        "falseNegatives": [
+          "linux"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-test-10",
+        "layout": "two_col_sidebar",
+        "falsePositives": [],
+        "falseNegatives": [
+          "web-accessibility"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": [
+          "web-accessibility"
+        ]
+      },
+      {
+        "id": "res-test-11",
+        "layout": "single_classic",
+        "falsePositives": [],
+        "falseNegatives": [
+          "mlops-basics"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": [
+          "mlops-basics"
+        ]
+      },
+      {
+        "id": "res-test-13",
+        "layout": "single_classic",
+        "falsePositives": [
+          "web-performance"
+        ],
+        "falseNegatives": [],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [
+          "web-performance"
+        ],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-test-15",
+        "layout": "single_classic",
+        "falsePositives": [],
+        "falseNegatives": [
+          "data-preprocessing",
+          "statistics"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": [
+          "data-preprocessing"
+        ]
+      },
+      {
+        "id": "res-test-16",
+        "layout": "single_compact",
+        "falsePositives": [
+          "kubernetes"
+        ],
+        "falseNegatives": [],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [
+          "kubernetes"
+        ],
+        "suggestedFN": []
+      },
+      {
+        "id": "res-test-17",
+        "layout": "single_classic",
+        "falsePositives": [],
+        "falseNegatives": [
+          "responsive-design",
+          "rest-apis"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [],
+        "suggestedFP": [],
+        "suggestedFN": [
+          "responsive-design"
+        ]
+      },
+      {
+        "id": "res-test-18",
+        "layout": "two_col_sidebar",
+        "falsePositives": [
+          "vector-databases"
+        ],
+        "falseNegatives": [
+          "statistics"
+        ],
+        "trapsLeaked": [],
+        "explicitFP": [
+          "machine-learning"
+        ],
+        "suggestedFP": [
+          "vector-databases"
+        ],
+        "suggestedFN": []
+      }
+    ]
+  },
+  "elapsedSeconds": 31.76
+}

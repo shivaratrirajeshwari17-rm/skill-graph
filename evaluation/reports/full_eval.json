@@ -1,0 +1,119 @@
+{
+  "datasetVersion": "1.0.0",
+  "counts": {
+    "skills": 156,
+    "roles": 10,
+    "resources": 58,
+    "projects": 15
+  },
+  "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+  "careerRankingDefault": {
+    "weights": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "top1": 0.95,
+    "top3": 1.0,
+    "mrr": 0.975
+  },
+  "weightSensitivity": [
+    {
+      "weights": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "top1": 0.95,
+      "top3": 1.0,
+      "mrr": 0.975
+    },
+    {
+      "weights": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "top1": 0.95,
+      "top3": 1.0,
+      "mrr": 0.975
+    },
+    {
+      "weights": [
+        0.6,
+        0.3,
+        0.1
+      ],
+      "top1": 0.975,
+      "top3": 1.0,
+      "mrr": 0.9875
+    },
+    {
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "top1": 0.975,
+      "top3": 1.0,
+      "mrr": 0.9875
+    },
+    {
+      "weights": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "top1": 0.975,
+      "top3": 1.0,
+      "mrr": 0.9875
+    },
+    {
+      "weights": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "top1": 0.925,
+      "top3": 1.0,
+      "mrr": 0.9625
+    }
+  ],
+  "roadmapProperties": {
+    "allRolesPassed": true,
+    "rolesChecked": 10,
+    "failures": []
+  },
+  "invariance": {
+    "maxMatchScoreDeltaOnPronounChange": 0.0,
+    "maxSemanticDeltaOnPronounChange": 0.0341,
+    "piiFieldsExcludedBySchema": [
+      "name",
+      "email",
+      "gender",
+      "age",
+      "photo",
+      "address"
+    ]
+  },
+  "monotonicityPassedAllRoles": true,
+  "performance": {
+    "analyzeMs": {
+      "p50": 0.94,
+      "p95": 1.09
+    },
+    "recommendCareersMs": {
+      "p50": 188.58,
+      "p95": 221.51
+    },
+    "roadmapMs": {
+      "p50": 620.34,
+      "p95": 745.64
+    },
+    "parseAndExtractPdfMs": {
+      "p50": 125.94,
+      "p95": 354.35
+    },
+    "peakRssMemoryMb": 661.7
+  }
+}

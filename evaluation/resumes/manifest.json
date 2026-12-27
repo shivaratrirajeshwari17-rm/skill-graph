@@ -1,0 +1,1055 @@
+{
+  "version": "1.0.0",
+  "totalResumes": 36,
+  "devCount": 18,
+  "testCount": 18,
+  "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+  "note": "Synthetic resumes with varied 1-column and 2-column layouts. Ground-truth labels are drafts awaiting user review and sign-off.",
+  "resumes": [
+    {
+      "id": "res-dev-01",
+      "split": "dev",
+      "roleFocus": "Backend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "dev/res-dev-01.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "python",
+        "fastapi",
+        "postgresql",
+        "docker",
+        "git",
+        "caching",
+        "rest-apis",
+        "authentication",
+        "automated-testing"
+      ],
+      "inferredExpected": [
+        "sql",
+        "linux"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-02",
+      "split": "dev",
+      "roleFocus": "Frontend Engineer",
+      "layout": "two_col_even",
+      "pdfPath": "dev/res-dev-02.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "html",
+        "css",
+        "javascript",
+        "typescript",
+        "react",
+        "tailwind-css",
+        "git",
+        "responsive-design",
+        "web-accessibility",
+        "frontend-testing"
+      ],
+      "inferredExpected": [
+        "automated-testing"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-03",
+      "split": "dev",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "single_compact",
+      "pdfPath": "dev/res-dev-03.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "certifications",
+        "projects",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "python",
+        "numpy",
+        "pandas",
+        "scikit-learn",
+        "pytorch",
+        "git",
+        "nlp",
+        "transformers-embeddings",
+        "model-evaluation"
+      ],
+      "inferredExpected": [
+        "machine-learning",
+        "deep-learning"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-04",
+      "split": "dev",
+      "roleFocus": "Backend Engineer",
+      "layout": "two_col_sidebar",
+      "pdfPath": "dev/res-dev-04.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "projects",
+        "skills"
+      ],
+      "explicitExpected": [
+        "nodejs",
+        "express",
+        "mongodb",
+        "docker",
+        "ci-cd",
+        "authentication",
+        "web-security",
+        "observability"
+      ],
+      "inferredExpected": [
+        "javascript",
+        "linux",
+        "git"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-05",
+      "split": "dev",
+      "roleFocus": "Frontend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "dev/res-dev-05.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "vue",
+        "javascript",
+        "typescript",
+        "html",
+        "css",
+        "state-management",
+        "web-performance",
+        "rest-apis"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": [
+        "nextjs",
+        "java"
+      ]
+    },
+    {
+      "id": "res-dev-06",
+      "split": "dev",
+      "roleFocus": "Backend Engineer",
+      "layout": "single_compact",
+      "pdfPath": "dev/res-dev-06.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "java",
+        "spring-boot",
+        "mysql",
+        "sql",
+        "git",
+        "linux",
+        "rest-apis"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": [
+        "docker",
+        "graphql",
+        "javascript"
+      ]
+    },
+    {
+      "id": "res-dev-07",
+      "split": "dev",
+      "roleFocus": "Backend Engineer",
+      "layout": "two_col_even",
+      "pdfPath": "dev/res-dev-07.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "projects",
+        "skills"
+      ],
+      "explicitExpected": [
+        "go",
+        "postgresql",
+        "docker",
+        "linux",
+        "git"
+      ],
+      "inferredExpected": [
+        "sql"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": [
+        "r"
+      ]
+    },
+    {
+      "id": "res-dev-08",
+      "split": "dev",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "single_classic",
+      "pdfPath": "dev/res-dev-08.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "projects",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "python",
+        "r",
+        "sql",
+        "pandas",
+        "statistics",
+        "data-preprocessing",
+        "scikit-learn"
+      ],
+      "inferredExpected": [
+        "machine-learning"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": [
+        "tensorflow"
+      ]
+    },
+    {
+      "id": "res-dev-09",
+      "split": "dev",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "two_col_sidebar",
+      "pdfPath": "dev/res-dev-09.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "certifications",
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "tensorflow",
+        "numpy",
+        "linear-algebra",
+        "docker",
+        "deep-learning",
+        "fastapi"
+      ],
+      "inferredExpected": [
+        "machine-learning",
+        "linux",
+        "rest-apis"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-10",
+      "split": "dev",
+      "roleFocus": "Frontend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "dev/res-dev-10.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "projects",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "angular",
+        "typescript",
+        "html",
+        "css",
+        "git",
+        "state-management",
+        "web-accessibility",
+        "frontend-testing"
+      ],
+      "inferredExpected": [
+        "javascript",
+        "automated-testing"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-11",
+      "split": "dev",
+      "roleFocus": "Backend Engineer",
+      "layout": "single_compact",
+      "pdfPath": "dev/res-dev-11.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "projects",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "sql",
+        "graphql",
+        "postgresql",
+        "linux",
+        "git",
+        "ci-cd"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [
+        "caching"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-12",
+      "split": "dev",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "single_classic",
+      "pdfPath": "dev/res-dev-12.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "python",
+        "pytorch",
+        "docker",
+        "fastapi",
+        "git"
+      ],
+      "inferredExpected": [
+        "deep-learning",
+        "machine-learning",
+        "linux",
+        "rest-apis"
+      ],
+      "suggestedExpected": [
+        "transformers-embeddings",
+        "mlops-basics"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-13",
+      "split": "dev",
+      "roleFocus": "Systems/Backend",
+      "layout": "two_col_even",
+      "pdfPath": "dev/res-dev-13.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "c",
+        "python",
+        "linux",
+        "sql",
+        "git",
+        "docker"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-14",
+      "split": "dev",
+      "roleFocus": "Backend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "dev/res-dev-14.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "javascript",
+        "nodejs",
+        "express",
+        "mongodb",
+        "caching",
+        "git",
+        "observability",
+        "web-security"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-15",
+      "split": "dev",
+      "roleFocus": "Frontend Engineer",
+      "layout": "two_col_sidebar",
+      "pdfPath": "dev/res-dev-15.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "projects",
+        "skills"
+      ],
+      "explicitExpected": [
+        "react",
+        "nextjs",
+        "typescript",
+        "tailwind-css",
+        "git",
+        "frontend-testing"
+      ],
+      "inferredExpected": [
+        "javascript",
+        "html",
+        "css",
+        "automated-testing"
+      ],
+      "suggestedExpected": [
+        "responsive-design"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-16",
+      "split": "dev",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "single_compact",
+      "pdfPath": "dev/res-dev-16.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "python",
+        "pandas",
+        "numpy",
+        "scikit-learn",
+        "mlops-basics",
+        "git",
+        "model-evaluation"
+      ],
+      "inferredExpected": [
+        "machine-learning",
+        "docker"
+      ],
+      "suggestedExpected": [
+        "data-structures-algorithms"
+      ],
+      "trapSkillsExcluded": [
+        "mongodb"
+      ]
+    },
+    {
+      "id": "res-dev-17",
+      "split": "dev",
+      "roleFocus": "Backend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "dev/res-dev-17.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "postgresql",
+        "docker",
+        "ci-cd",
+        "git",
+        "automated-testing"
+      ],
+      "inferredExpected": [
+        "sql",
+        "linux"
+      ],
+      "suggestedExpected": [
+        "system-design"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-dev-18",
+      "split": "dev",
+      "roleFocus": "Frontend Engineer",
+      "layout": "two_col_even",
+      "pdfPath": "dev/res-dev-18.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "html",
+        "css",
+        "javascript",
+        "react",
+        "state-management",
+        "git",
+        "rest-apis"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [
+        "web-accessibility"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-01",
+      "split": "test",
+      "roleFocus": "Backend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "test/res-test-01.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "typescript",
+        "nodejs",
+        "express",
+        "postgresql",
+        "caching",
+        "docker",
+        "git",
+        "authentication",
+        "web-security",
+        "rest-apis",
+        "automated-testing"
+      ],
+      "inferredExpected": [
+        "javascript",
+        "sql",
+        "linux"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-02",
+      "split": "test",
+      "roleFocus": "Frontend Engineer",
+      "layout": "two_col_sidebar",
+      "pdfPath": "test/res-test-02.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "react",
+        "typescript",
+        "tailwind-css",
+        "html",
+        "css",
+        "git",
+        "responsive-design",
+        "web-accessibility",
+        "frontend-testing",
+        "ci-cd"
+      ],
+      "inferredExpected": [
+        "javascript",
+        "automated-testing"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-03",
+      "split": "test",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "two_col_even",
+      "pdfPath": "test/res-test-03.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "certifications",
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "numpy",
+        "pandas",
+        "scikit-learn",
+        "pytorch",
+        "docker",
+        "fastapi",
+        "model-evaluation",
+        "data-preprocessing"
+      ],
+      "inferredExpected": [
+        "machine-learning",
+        "deep-learning",
+        "linux",
+        "rest-apis"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-04",
+      "split": "test",
+      "roleFocus": "Backend Engineer",
+      "layout": "single_compact",
+      "pdfPath": "test/res-test-04.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "java",
+        "spring-boot",
+        "mysql",
+        "linux",
+        "git",
+        "docker",
+        "rest-apis",
+        "observability"
+      ],
+      "inferredExpected": [
+        "sql"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": [
+        "react",
+        "angular",
+        "javascript"
+      ]
+    },
+    {
+      "id": "res-test-05",
+      "split": "test",
+      "roleFocus": "Frontend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "test/res-test-05.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "projects",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "vue",
+        "javascript",
+        "html",
+        "css",
+        "state-management",
+        "git",
+        "web-performance",
+        "automated-testing"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-06",
+      "split": "test",
+      "roleFocus": "Backend Engineer",
+      "layout": "two_col_even",
+      "pdfPath": "test/res-test-06.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "go",
+        "postgresql",
+        "graphql",
+        "docker",
+        "git",
+        "ci-cd"
+      ],
+      "inferredExpected": [
+        "sql",
+        "linux"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": [
+        "pytorch",
+        "tensorflow"
+      ]
+    },
+    {
+      "id": "res-test-07",
+      "split": "test",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "single_classic",
+      "pdfPath": "test/res-test-07.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "python",
+        "r",
+        "sql",
+        "statistics",
+        "linear-algebra"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-08",
+      "split": "test",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "single_compact",
+      "pdfPath": "test/res-test-08.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "projects",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "nlp",
+        "transformers-embeddings",
+        "fastapi",
+        "docker",
+        "git"
+      ],
+      "inferredExpected": [
+        "linux",
+        "rest-apis"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-09",
+      "split": "test",
+      "roleFocus": "Backend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "test/res-test-09.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "fastapi",
+        "mongodb",
+        "caching",
+        "linux",
+        "git",
+        "authentication"
+      ],
+      "inferredExpected": [
+        "rest-apis"
+      ],
+      "suggestedExpected": [
+        "system-design"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-10",
+      "split": "test",
+      "roleFocus": "Frontend Engineer",
+      "layout": "two_col_sidebar",
+      "pdfPath": "test/res-test-10.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "angular",
+        "typescript",
+        "css",
+        "html",
+        "state-management",
+        "git",
+        "frontend-testing"
+      ],
+      "inferredExpected": [
+        "javascript",
+        "automated-testing"
+      ],
+      "suggestedExpected": [
+        "web-accessibility"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-11",
+      "split": "test",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "single_classic",
+      "pdfPath": "test/res-test-11.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "projects",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "tensorflow",
+        "pandas",
+        "numpy",
+        "sql",
+        "git",
+        "deep-learning"
+      ],
+      "inferredExpected": [
+        "machine-learning"
+      ],
+      "suggestedExpected": [
+        "mlops-basics"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-12",
+      "split": "test",
+      "roleFocus": "Systems/Backend",
+      "layout": "single_compact",
+      "pdfPath": "test/res-test-12.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "c",
+        "linux",
+        "python",
+        "git",
+        "sql"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": [
+        "r",
+        "go"
+      ]
+    },
+    {
+      "id": "res-test-13",
+      "split": "test",
+      "roleFocus": "Frontend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "test/res-test-13.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills",
+        "summary"
+      ],
+      "explicitExpected": [
+        "nextjs",
+        "react",
+        "typescript",
+        "tailwind-css",
+        "rest-apis",
+        "git",
+        "frontend-testing"
+      ],
+      "inferredExpected": [
+        "javascript",
+        "html",
+        "css",
+        "automated-testing"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": [
+        "vue",
+        "angular",
+        "java"
+      ]
+    },
+    {
+      "id": "res-test-14",
+      "split": "test",
+      "roleFocus": "Backend Engineer",
+      "layout": "two_col_even",
+      "pdfPath": "test/res-test-14.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "nodejs",
+        "express",
+        "postgresql",
+        "mongodb",
+        "docker",
+        "git",
+        "web-security",
+        "observability"
+      ],
+      "inferredExpected": [
+        "javascript",
+        "sql",
+        "linux"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-15",
+      "split": "test",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "single_classic",
+      "pdfPath": "test/res-test-15.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "projects",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "machine-learning",
+        "statistics",
+        "numpy",
+        "pandas",
+        "git"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [
+        "data-preprocessing",
+        "data-structures-algorithms"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-16",
+      "split": "test",
+      "roleFocus": "Backend Engineer",
+      "layout": "single_compact",
+      "pdfPath": "test/res-test-16.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "experience",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "fastapi",
+        "sql",
+        "docker",
+        "ci-cd",
+        "automated-testing"
+      ],
+      "inferredExpected": [
+        "rest-apis",
+        "linux",
+        "git"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": [
+        "spring-boot",
+        "java"
+      ]
+    },
+    {
+      "id": "res-test-17",
+      "split": "test",
+      "roleFocus": "Frontend Engineer",
+      "layout": "single_classic",
+      "pdfPath": "test/res-test-17.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "projects",
+        "skills"
+      ],
+      "explicitExpected": [
+        "html",
+        "css",
+        "javascript",
+        "react",
+        "state-management",
+        "git",
+        "rest-apis"
+      ],
+      "inferredExpected": [],
+      "suggestedExpected": [
+        "responsive-design"
+      ],
+      "trapSkillsExcluded": []
+    },
+    {
+      "id": "res-test-18",
+      "split": "test",
+      "roleFocus": "AI/ML Engineer",
+      "layout": "two_col_sidebar",
+      "pdfPath": "test/res-test-18.pdf",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "expectedSections": [
+        "education",
+        "experience",
+        "projects",
+        "skills"
+      ],
+      "explicitExpected": [
+        "python",
+        "pytorch",
+        "linear-algebra",
+        "statistics",
+        "docker",
+        "git",
+        "transformers-embeddings",
+        "model-evaluation",
+        "rest-apis"
+      ],
+      "inferredExpected": [
+        "deep-learning",
+        "machine-learning",
+        "linux",
+        "nlp"
+      ],
+      "suggestedExpected": [],
+      "trapSkillsExcluded": []
+    }
+  ]
+}

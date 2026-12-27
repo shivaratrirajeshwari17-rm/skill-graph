@@ -1,0 +1,2478 @@
+{
+  "version": "1.0.0",
+  "datasetVersion": "1.0.0",
+  "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+  "count": 40,
+  "profiles": [
+    {
+      "id": "prof-01",
+      "expectedRoleId": "backend-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "fastapi",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "sql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "postgresql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "rest-apis",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "authentication",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "docker",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "automated-testing",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Backend Engineer",
+          "domain": "apis",
+          "summary": "Backend software engineer building scalable REST APIs and relational schemas."
+        }
+      ],
+      "interests": [
+        "apis",
+        "databases",
+        "security"
+      ]
+    },
+    {
+      "id": "prof-02",
+      "expectedRoleId": "backend-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "fastapi",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "sql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "postgresql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "rest-apis",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "authentication",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "docker",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "automated-testing",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "caching",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Backend Engineer",
+          "domain": "apis",
+          "summary": "Engineer transitioning into backend engineer work. Backend software engineer building scalable REST APIs and relational schemas."
+        }
+      ],
+      "interests": [
+        "apis",
+        "databases"
+      ]
+    },
+    {
+      "id": "prof-03",
+      "expectedRoleId": "backend-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "fastapi",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "sql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "postgresql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "rest-apis",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "authentication",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Backend Engineer",
+          "domain": "apis",
+          "summary": "Experienced practitioner: Backend software engineer building scalable REST APIs and relational schemas."
+        }
+      ],
+      "interests": [
+        "apis",
+        "databases",
+        "security"
+      ]
+    },
+    {
+      "id": "prof-04",
+      "expectedRoleId": "backend-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "fastapi",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "sql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "postgresql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "rest-apis",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Backend Engineer",
+          "domain": "apis",
+          "summary": "Early-career specialist focused on apis. Backend software engineer building scalable REST APIs and relational schemas."
+        }
+      ],
+      "interests": [
+        "apis"
+      ]
+    },
+    {
+      "id": "prof-05",
+      "expectedRoleId": "frontend-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "html",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "css",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "javascript",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "typescript",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "react",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "responsive-design",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "web-accessibility",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "state-management",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Frontend Engineer",
+          "domain": "ui",
+          "summary": "Frontend engineer crafting accessible responsive React interfaces."
+        }
+      ],
+      "interests": [
+        "ui",
+        "ux",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "prof-06",
+      "expectedRoleId": "frontend-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "css",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "javascript",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "typescript",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "react",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "responsive-design",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "web-accessibility",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "state-management",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "frontend-testing",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Frontend Engineer",
+          "domain": "ui",
+          "summary": "Engineer transitioning into frontend engineer work. Frontend engineer crafting accessible responsive React interfaces."
+        }
+      ],
+      "interests": [
+        "ui",
+        "ux"
+      ]
+    },
+    {
+      "id": "prof-07",
+      "expectedRoleId": "frontend-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "html",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "css",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "javascript",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "typescript",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "react",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "responsive-design",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Frontend Engineer",
+          "domain": "ui",
+          "summary": "Experienced practitioner: Frontend engineer crafting accessible responsive React interfaces."
+        }
+      ],
+      "interests": [
+        "ui",
+        "ux",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "prof-08",
+      "expectedRoleId": "frontend-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "html",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "css",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "javascript",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "typescript",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "react",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Frontend Engineer",
+          "domain": "ui",
+          "summary": "Early-career specialist focused on ui. Frontend engineer crafting accessible responsive React interfaces."
+        }
+      ],
+      "interests": [
+        "ui"
+      ]
+    },
+    {
+      "id": "prof-09",
+      "expectedRoleId": "ai-ml-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "statistics",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linear-algebra",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "numpy",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "pandas",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-preprocessing",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "machine-learning",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "scikit-learn",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Ai Ml Engineer",
+          "domain": "machine-learning",
+          "summary": "Applied ML engineer training and evaluating neural and NLP models."
+        }
+      ],
+      "interests": [
+        "machine-learning",
+        "nlp",
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "prof-10",
+      "expectedRoleId": "ai-ml-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "statistics",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "linear-algebra",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "numpy",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "pandas",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-preprocessing",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "machine-learning",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "scikit-learn",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "model-evaluation",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Ai Ml Engineer",
+          "domain": "machine-learning",
+          "summary": "Engineer transitioning into ai ml engineer work. Applied ML engineer training and evaluating neural and NLP models."
+        }
+      ],
+      "interests": [
+        "machine-learning",
+        "nlp"
+      ]
+    },
+    {
+      "id": "prof-11",
+      "expectedRoleId": "ai-ml-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "statistics",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linear-algebra",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "numpy",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "pandas",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-preprocessing",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Ai Ml Engineer",
+          "domain": "machine-learning",
+          "summary": "Experienced practitioner: Applied ML engineer training and evaluating neural and NLP models."
+        }
+      ],
+      "interests": [
+        "machine-learning",
+        "nlp",
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "prof-12",
+      "expectedRoleId": "ai-ml-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "statistics",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "linear-algebra",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "numpy",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "pandas",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Ai Ml Engineer",
+          "domain": "machine-learning",
+          "summary": "Early-career specialist focused on machine-learning. Applied ML engineer training and evaluating neural and NLP models."
+        }
+      ],
+      "interests": [
+        "machine-learning"
+      ]
+    },
+    {
+      "id": "prof-13",
+      "expectedRoleId": "full-stack-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "html",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "css",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "javascript",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "typescript",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "react",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "express",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "rest-apis",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "authentication",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Full Stack Engineer",
+          "domain": "web",
+          "summary": "Full-stack product engineer shipping React UIs and Node.js APIs end-to-end."
+        }
+      ],
+      "interests": [
+        "web",
+        "full-stack",
+        "apis"
+      ]
+    },
+    {
+      "id": "prof-14",
+      "expectedRoleId": "full-stack-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "css",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "javascript",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "typescript",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "react",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "express",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "rest-apis",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "authentication",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "sql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Full Stack Engineer",
+          "domain": "web",
+          "summary": "Engineer transitioning into full stack engineer work. Full-stack product engineer shipping React UIs and Node.js APIs end-to-end."
+        }
+      ],
+      "interests": [
+        "web",
+        "full-stack"
+      ]
+    },
+    {
+      "id": "prof-15",
+      "expectedRoleId": "full-stack-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "html",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "css",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "javascript",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "typescript",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "react",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "express",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Full Stack Engineer",
+          "domain": "web",
+          "summary": "Experienced practitioner: Full-stack product engineer shipping React UIs and Node.js APIs end-to-end."
+        }
+      ],
+      "interests": [
+        "web",
+        "full-stack",
+        "apis"
+      ]
+    },
+    {
+      "id": "prof-16",
+      "expectedRoleId": "full-stack-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "html",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "css",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "javascript",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "typescript",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "react",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Full Stack Engineer",
+          "domain": "web",
+          "summary": "Early-career specialist focused on web. Full-stack product engineer shipping React UIs and Node.js APIs end-to-end."
+        }
+      ],
+      "interests": [
+        "web"
+      ]
+    },
+    {
+      "id": "prof-17",
+      "expectedRoleId": "data-scientist",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "sql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "statistics",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "pandas",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "exploratory-data-analysis",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "machine-learning",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "ab-testing",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-visualization",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Scientist",
+          "domain": "data",
+          "summary": "Data scientist running A/B experiments, EDA, and predictive models."
+        }
+      ],
+      "interests": [
+        "data",
+        "statistics",
+        "experimentation"
+      ]
+    },
+    {
+      "id": "prof-18",
+      "expectedRoleId": "data-scientist",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "sql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "statistics",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "pandas",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "exploratory-data-analysis",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "machine-learning",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "ab-testing",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-visualization",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "storytelling-data",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Scientist",
+          "domain": "data",
+          "summary": "Engineer transitioning into data scientist work. Data scientist running A/B experiments, EDA, and predictive models."
+        }
+      ],
+      "interests": [
+        "data",
+        "statistics"
+      ]
+    },
+    {
+      "id": "prof-19",
+      "expectedRoleId": "data-scientist",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "sql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "statistics",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "pandas",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "exploratory-data-analysis",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "machine-learning",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Scientist",
+          "domain": "data",
+          "summary": "Experienced practitioner: Data scientist running A/B experiments, EDA, and predictive models."
+        }
+      ],
+      "interests": [
+        "data",
+        "statistics",
+        "experimentation"
+      ]
+    },
+    {
+      "id": "prof-20",
+      "expectedRoleId": "data-scientist",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "sql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "statistics",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "pandas",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "exploratory-data-analysis",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Scientist",
+          "domain": "data",
+          "summary": "Early-career specialist focused on data. Data scientist running A/B experiments, EDA, and predictive models."
+        }
+      ],
+      "interests": [
+        "data"
+      ]
+    },
+    {
+      "id": "prof-21",
+      "expectedRoleId": "data-analyst",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "sql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "sql-analytics",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "excel-spreadsheets",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "bi-dashboards",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-visualization",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "storytelling-data",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "statistics",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "exploratory-data-analysis",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Analyst",
+          "domain": "analytics",
+          "summary": "Data analyst creating executive KPI dashboards and cohort SQL reports."
+        }
+      ],
+      "interests": [
+        "analytics",
+        "dashboards",
+        "business"
+      ]
+    },
+    {
+      "id": "prof-22",
+      "expectedRoleId": "data-analyst",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "sql-analytics",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "excel-spreadsheets",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "bi-dashboards",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-visualization",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "storytelling-data",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "statistics",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "exploratory-data-analysis",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-modeling",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Analyst",
+          "domain": "analytics",
+          "summary": "Engineer transitioning into data analyst work. Data analyst creating executive KPI dashboards and cohort SQL reports."
+        }
+      ],
+      "interests": [
+        "analytics",
+        "dashboards"
+      ]
+    },
+    {
+      "id": "prof-23",
+      "expectedRoleId": "data-analyst",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "sql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "sql-analytics",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "excel-spreadsheets",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "bi-dashboards",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-visualization",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "storytelling-data",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Analyst",
+          "domain": "analytics",
+          "summary": "Experienced practitioner: Data analyst creating executive KPI dashboards and cohort SQL reports."
+        }
+      ],
+      "interests": [
+        "analytics",
+        "dashboards",
+        "business"
+      ]
+    },
+    {
+      "id": "prof-24",
+      "expectedRoleId": "data-analyst",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "sql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "sql-analytics",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "excel-spreadsheets",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "bi-dashboards",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-visualization",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Analyst",
+          "domain": "analytics",
+          "summary": "Early-career specialist focused on analytics. Data analyst creating executive KPI dashboards and cohort SQL reports."
+        }
+      ],
+      "interests": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "prof-25",
+      "expectedRoleId": "data-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "sql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "etl-elt",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-modeling",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-warehousing",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "apache-airflow",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "dbt",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-quality",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Engineer",
+          "domain": "data",
+          "summary": "Data engineer orchestrating reliable ELT DAGs and warehouse star schemas."
+        }
+      ],
+      "interests": [
+        "data",
+        "pipelines",
+        "databases"
+      ]
+    },
+    {
+      "id": "prof-26",
+      "expectedRoleId": "data-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "sql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "etl-elt",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-modeling",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-warehousing",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "apache-airflow",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "dbt",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-quality",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "distributed-data",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Engineer",
+          "domain": "data",
+          "summary": "Engineer transitioning into data engineer work. Data engineer orchestrating reliable ELT DAGs and warehouse star schemas."
+        }
+      ],
+      "interests": [
+        "data",
+        "pipelines"
+      ]
+    },
+    {
+      "id": "prof-27",
+      "expectedRoleId": "data-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "sql",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "etl-elt",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-modeling",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-warehousing",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "apache-airflow",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Engineer",
+          "domain": "data",
+          "summary": "Experienced practitioner: Data engineer orchestrating reliable ELT DAGs and warehouse star schemas."
+        }
+      ],
+      "interests": [
+        "data",
+        "pipelines",
+        "databases"
+      ]
+    },
+    {
+      "id": "prof-28",
+      "expectedRoleId": "data-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "sql",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "etl-elt",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-modeling",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-warehousing",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Engineer",
+          "domain": "data",
+          "summary": "Early-career specialist focused on data. Data engineer orchestrating reliable ELT DAGs and warehouse star schemas."
+        }
+      ],
+      "interests": [
+        "data"
+      ]
+    },
+    {
+      "id": "prof-29",
+      "expectedRoleId": "mlops-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "docker",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "mlops-basics",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "ci-cd",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "fastapi",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "kubernetes",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "mlflow",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "data-drift-monitoring",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Mlops Engineer",
+          "domain": "mlops",
+          "summary": "MLOps engineer deploying versioned models with drift alerts and CI/CD."
+        }
+      ],
+      "interests": [
+        "mlops",
+        "automation",
+        "containers"
+      ]
+    },
+    {
+      "id": "prof-30",
+      "expectedRoleId": "mlops-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "docker",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "mlops-basics",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "ci-cd",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "fastapi",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "kubernetes",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "mlflow",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "data-drift-monitoring",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "observability",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Mlops Engineer",
+          "domain": "mlops",
+          "summary": "Engineer transitioning into mlops engineer work. MLOps engineer deploying versioned models with drift alerts and CI/CD."
+        }
+      ],
+      "interests": [
+        "mlops",
+        "automation"
+      ]
+    },
+    {
+      "id": "prof-31",
+      "expectedRoleId": "mlops-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "docker",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "mlops-basics",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "ci-cd",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "fastapi",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "kubernetes",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Mlops Engineer",
+          "domain": "mlops",
+          "summary": "Experienced practitioner: MLOps engineer deploying versioned models with drift alerts and CI/CD."
+        }
+      ],
+      "interests": [
+        "mlops",
+        "automation",
+        "containers"
+      ]
+    },
+    {
+      "id": "prof-32",
+      "expectedRoleId": "mlops-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "python",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "docker",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "mlops-basics",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "ci-cd",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "fastapi",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Mlops Engineer",
+          "domain": "mlops",
+          "summary": "Early-career specialist focused on mlops. MLOps engineer deploying versioned models with drift alerts and CI/CD."
+        }
+      ],
+      "interests": [
+        "mlops"
+      ]
+    },
+    {
+      "id": "prof-33",
+      "expectedRoleId": "devops-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "docker",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "ci-cd",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "kubernetes",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "terraform",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "aws",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "observability",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "grafana",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Devops Engineer",
+          "domain": "devops",
+          "summary": "DevOps engineer automating Terraform infrastructure and Kubernetes clusters."
+        }
+      ],
+      "interests": [
+        "devops",
+        "cloud",
+        "reliability"
+      ]
+    },
+    {
+      "id": "prof-34",
+      "expectedRoleId": "devops-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "docker",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "ci-cd",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "kubernetes",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "terraform",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "aws",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "observability",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "grafana",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "incident-response",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Devops Engineer",
+          "domain": "devops",
+          "summary": "Engineer transitioning into devops engineer work. DevOps engineer automating Terraform infrastructure and Kubernetes clusters."
+        }
+      ],
+      "interests": [
+        "devops",
+        "cloud"
+      ]
+    },
+    {
+      "id": "prof-35",
+      "expectedRoleId": "devops-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "docker",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "ci-cd",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "kubernetes",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "terraform",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "aws",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Devops Engineer",
+          "domain": "devops",
+          "summary": "Experienced practitioner: DevOps engineer automating Terraform infrastructure and Kubernetes clusters."
+        }
+      ],
+      "interests": [
+        "devops",
+        "cloud",
+        "reliability"
+      ]
+    },
+    {
+      "id": "prof-36",
+      "expectedRoleId": "devops-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "linux",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "docker",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "ci-cd",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "kubernetes",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "terraform",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Devops Engineer",
+          "domain": "devops",
+          "summary": "Early-career specialist focused on devops. DevOps engineer automating Terraform infrastructure and Kubernetes clusters."
+        }
+      ],
+      "interests": [
+        "devops"
+      ]
+    },
+    {
+      "id": "prof-37",
+      "expectedRoleId": "cloud-security-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "web-security",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "authentication",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "iam-least-privilege",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "computer-networking",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "tls-cryptography",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "threat-modeling",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "sast-dast",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "secrets-management",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Cloud Security Engineer",
+          "domain": "security",
+          "summary": "Cloud security engineer hardening IAM, TLS, containers, and threat models."
+        }
+      ],
+      "interests": [
+        "security",
+        "privacy",
+        "networking"
+      ]
+    },
+    {
+      "id": "prof-38",
+      "expectedRoleId": "cloud-security-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "authentication",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "iam-least-privilege",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "computer-networking",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "tls-cryptography",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "threat-modeling",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "sast-dast",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "secrets-management",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "container-security",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Cloud Security Engineer",
+          "domain": "security",
+          "summary": "Engineer transitioning into cloud security engineer work. Cloud security engineer hardening IAM, TLS, containers, and threat models."
+        }
+      ],
+      "interests": [
+        "security",
+        "privacy"
+      ]
+    },
+    {
+      "id": "prof-39",
+      "expectedRoleId": "cloud-security-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "web-security",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "authentication",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "iam-least-privilege",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "computer-networking",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "tls-cryptography",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "threat-modeling",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "git",
+          "level": 3,
+          "evidenceFactor": 0.8
+        },
+        {
+          "skillId": "linux",
+          "level": 3,
+          "evidenceFactor": 0.8
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Cloud Security Engineer",
+          "domain": "security",
+          "summary": "Experienced practitioner: Cloud security engineer hardening IAM, TLS, containers, and threat models."
+        }
+      ],
+      "interests": [
+        "security",
+        "privacy",
+        "networking"
+      ]
+    },
+    {
+      "id": "prof-40",
+      "expectedRoleId": "cloud-security-engineer",
+      "labelStatus": "DRAFT_AWAITING_USER_REVIEW",
+      "skills": [
+        {
+          "skillId": "web-security",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "authentication",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "iam-least-privilege",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "computer-networking",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "tls-cryptography",
+          "level": 2,
+          "evidenceFactor": 0.5
+        },
+        {
+          "skillId": "git",
+          "level": 2,
+          "evidenceFactor": 0.5
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S.",
+          "field": "Computer Science"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Cloud Security Engineer",
+          "domain": "security",
+          "summary": "Early-career specialist focused on security. Cloud security engineer hardening IAM, TLS, containers, and threat models."
+        }
+      ],
+      "interests": [
+        "security"
+      ]
+    }
+  ]
+}

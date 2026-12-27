@@ -1,0 +1,757 @@
+[
+  {
+    "id": "proj-auth-rest-api",
+    "title": "Authenticated Task Tracker REST API",
+    "brief": "Build a paginated REST API with user registration, password hashing, short-lived JWT access tokens, rotating httpOnly refresh cookies, role-based access control, and automated integration tests.",
+    "skillsPracticed": [
+      {
+        "skillId": "rest-apis",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "authentication",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "automated-testing",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "web-security",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "express",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "nodejs",
+        "targetLevel": 3
+      }
+    ],
+    "prerequisites": [
+      "javascript",
+      "nodejs",
+      "rest-apis"
+    ],
+    "estimatedHours": 18,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "Versioned /api/v1 OpenAPI or Markdown API reference",
+      "Auth middleware with ownership checks and RBAC",
+      "Integration test suite covering unauthorized and cross-user access"
+    ],
+    "acceptanceChecklist": [
+      "Passwords are hashed with bcrypt or Argon2 and never returned in responses",
+      "Refresh tokens rotate and detect reuse",
+      "Every protected route rejects missing/expired tokens and another user's resource IDs",
+      "Automated tests pass cleanly from a fresh environment"
+    ]
+  },
+  {
+    "id": "proj-sql-analytics-service",
+    "title": "Relational Schema & Query Optimization Lab",
+    "brief": "Design a normalized PostgreSQL schema for orders and events, populate realistic synthetic rows, benchmark slow queries with EXPLAIN ANALYZE, add targeted indexes, and expose read endpoints with pagination.",
+    "skillsPracticed": [
+      {
+        "skillId": "sql",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "postgresql",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "caching",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "mysql",
+        "targetLevel": 2
+      }
+    ],
+    "prerequisites": [
+      "sql"
+    ],
+    "estimatedHours": 12,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "SQL migration scripts with foreign keys and constraints",
+      "Before/after EXPLAIN ANALYZE latency comparison note",
+      "Optional Redis cache layer with explicit TTL invalidation"
+    ],
+    "acceptanceChecklist": [
+      "Schema uses proper foreign keys, constraints, and composite indexes",
+      "Top 3 slow queries show documented latency reduction after indexing",
+      "List endpoints enforce bounded cursor or limit/offset pagination"
+    ]
+  },
+  {
+    "id": "proj-containerized-api-service",
+    "title": "Containerized Multi-Service Backend Starter",
+    "brief": "Package a Python FastAPI or Java Spring Boot service plus a Go worker stub with Docker Compose, health/readiness probes, structured JSON logs with request IDs, and a GitHub Actions CI pipeline.",
+    "skillsPracticed": [
+      {
+        "skillId": "fastapi",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "python",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "spring-boot",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "java",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "go",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "docker",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "linux",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "ci-cd",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "observability",
+        "targetLevel": 2
+      }
+    ],
+    "prerequisites": [
+      "git",
+      "linux"
+    ],
+    "estimatedHours": 14,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "Multi-stage non-root Dockerfile",
+      "docker-compose.yml with healthcheck-gated startup",
+      "CI workflow running lint, tests, and container build"
+    ],
+    "acceptanceChecklist": [
+      "Container runs as a non-root user and exposes /health and /ready",
+      "Logs are valid JSON containing requestId with no secret values",
+      "CI pipeline passes on a clean checkout"
+    ]
+  },
+  {
+    "id": "proj-accessible-dashboard-ui",
+    "title": "Accessible Responsive Analytics Dashboard",
+    "brief": "Create a keyboard-navigable dashboard with semantic HTML landmarks, responsive CSS grid layout, light/dark contrast compliance, reusable typed components, and loading/empty/error states.",
+    "skillsPracticed": [
+      {
+        "skillId": "html",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "css",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "responsive-design",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "web-accessibility",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "tailwind-css",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "typescript",
+        "targetLevel": 3
+      }
+    ],
+    "prerequisites": [
+      "html",
+      "css",
+      "javascript"
+    ],
+    "estimatedHours": 14,
+    "difficulty": "beginner",
+    "deliverables": [
+      "Responsive layout verified at 375px, 768px, and 1280px viewports",
+      "Accessible filter controls, skip link, and chart text alternatives",
+      "Documented WCAG contrast check notes"
+    ],
+    "acceptanceChecklist": [
+      "All interactive elements are reachable and operable by keyboard alone",
+      "Every data panel renders explicit loading, empty, and error states",
+      "Zero horizontal overflow at mobile 375px width"
+    ]
+  },
+  {
+    "id": "proj-spa-task-workspace",
+    "title": "Typed SPA Task Workspace with E2E Tests",
+    "brief": "Build an interactive single-page application in React, Vue, or Angular backed by a REST API, featuring optimistic/predictable state management, strict TypeScript types, component tests, and one Playwright end-to-end flow.",
+    "skillsPracticed": [
+      {
+        "skillId": "javascript",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "typescript",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "react",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "vue",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "angular",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "state-management",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "frontend-testing",
+        "targetLevel": 2
+      }
+    ],
+    "prerequisites": [
+      "javascript",
+      "html",
+      "css"
+    ],
+    "estimatedHours": 20,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "CRUD UI connected to a typed HTTP client",
+      "Component test suite verifying user interactions",
+      "Playwright end-to-end spec covering create, filter, and complete"
+    ],
+    "acceptanceChecklist": [
+      "Zero TypeScript errors under strict mode",
+      "Form validation shows clear inline error messages",
+      "Component and Playwright E2E tests pass headless"
+    ]
+  },
+  {
+    "id": "proj-web-perf-audit",
+    "title": "Frontend Performance Audit & Optimization",
+    "brief": "Take an existing React or Next.js app, capture baseline bundle sizes and Core Web Vitals, apply route-level code splitting, image sizing, and caching, and publish a measured before/after report.",
+    "skillsPracticed": [
+      {
+        "skillId": "web-performance",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "nextjs",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "react",
+        "targetLevel": 3
+      }
+    ],
+    "prerequisites": [
+      "javascript",
+      "html",
+      "css",
+      "react"
+    ],
+    "estimatedHours": 8,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "Before/after bundle analysis summary",
+      "Measured Lighthouse or Web Vitals trace notes"
+    ],
+    "acceptanceChecklist": [
+      "At least one route or heavy chart dependency is lazy-loaded",
+      "Report records exact measured bundle and timing deltas"
+    ]
+  },
+  {
+    "id": "proj-tabular-ml-pipeline",
+    "title": "Leak-Free Tabular ML Baseline & Evaluation Report",
+    "brief": "Clean a public tabular dataset with Pandas/NumPy, build a scikit-learn Pipeline comparing a naive baseline against regularized linear and tree models, use proper cross-validation, and document error slices.",
+    "skillsPracticed": [
+      {
+        "skillId": "python",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "numpy",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "pandas",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "statistics",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "data-preprocessing",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "machine-learning",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "scikit-learn",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "model-evaluation",
+        "targetLevel": 3
+      }
+    ],
+    "prerequisites": [
+      "python",
+      "statistics"
+    ],
+    "estimatedHours": 18,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "Reproducible Python training script with fixed random seeds",
+      "Held-out evaluation report comparing baseline vs tuned model",
+      "Error analysis section listing concrete failure examples"
+    ],
+    "acceptanceChecklist": [
+      "All imputers, encoders, and scalers are fit strictly inside train folds",
+      "Test split is evaluated once after model/hyperparameter selection",
+      "Unit test checks schema assumptions and deterministic predictions"
+    ]
+  },
+  {
+    "id": "proj-semantic-skill-matcher",
+    "title": "Rule + Embedding NLP Extraction Service",
+    "brief": "Combine exact phrase matching with pretrained sentence-transformer embeddings to map noisy text lines to a canonical catalog, run an ablation report comparing keyword vs alias vs embedding F1, and serve via FastAPI.",
+    "skillsPracticed": [
+      {
+        "skillId": "nlp",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "transformers-embeddings",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "model-evaluation",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "fastapi",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "automated-testing",
+        "targetLevel": 2
+      }
+    ],
+    "prerequisites": [
+      "python",
+      "machine-learning"
+    ],
+    "estimatedHours": 20,
+    "difficulty": "advanced",
+    "deliverables": [
+      "Versioned extraction module with negation handling",
+      "Dev-vs-test precision/recall/F1 ablation script and report",
+      "FastAPI endpoint with Pydantic validation and unit tests"
+    ],
+    "acceptanceChecklist": [
+      "Thresholds are tuned strictly on the development split",
+      "Negated and aspirational statements are excluded from positive matches",
+      "Invariance tests confirm non-predictive personal tokens do not change scores"
+    ]
+  },
+  {
+    "id": "proj-dl-classifier-serving",
+    "title": "Containerized Deep Learning Classifier API",
+    "brief": "Train or fine-tune a small neural classifier in PyTorch or TensorFlow on a public benchmark, log metrics reproducibly, export CPU inference weights, and wrap it in a Dockerized FastAPI service with latency benchmarks.",
+    "skillsPracticed": [
+      {
+        "skillId": "deep-learning",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "pytorch",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "tensorflow",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "mlops-basics",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "docker",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "linear-algebra",
+        "targetLevel": 2
+      }
+    ],
+    "prerequisites": [
+      "python",
+      "numpy",
+      "machine-learning"
+    ],
+    "estimatedHours": 22,
+    "difficulty": "advanced",
+    "deliverables": [
+      "Training script with reproducible seed and saved evaluation metrics",
+      "CPU-only Docker image serving predictions via HTTP",
+      "Measured p50/p95 latency and peak RSS memory note"
+    ],
+    "acceptanceChecklist": [
+      "Model artifact and preprocessing config are versioned together",
+      "Service validates input payloads and returns structured errors",
+      "Peak memory and inference latency are measured and recorded"
+    ]
+  },
+  {
+    "id": "proj-fullstack-app-e2e",
+    "title": "Full-Stack Issue Tracker with Auth & CI",
+    "brief": "Build a React + TypeScript frontend talking to an Express, NestJS, or FastAPI backend with JWT refresh rotation, relational schema, and CI tests.",
+    "skillsPracticed": [
+      {
+        "skillId": "react",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "express",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "nestjs",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "fastapi",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "typescript",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "authentication",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "ci-cd",
+        "targetLevel": 2
+      }
+    ],
+    "prerequisites": [
+      "javascript",
+      "html",
+      "css",
+      "rest-apis"
+    ],
+    "estimatedHours": 24,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "Working frontend and backend repo",
+      "Automated lint, unit, and E2E CI pipeline"
+    ],
+    "acceptanceChecklist": [
+      "Every protected route enforces ownership checks",
+      "Refresh tokens rotate inside httpOnly cookies with CSRF protection",
+      "UI handles loading, empty, and error states cleanly"
+    ]
+  },
+  {
+    "id": "proj-eda-ab-test-study",
+    "title": "Product Funnel EDA & A/B Test Readout",
+    "brief": "Analyze a public clickstream or conversion dataset using Python, Pandas, analytical SQL, and hypothesis tests, then write a concise stakeholder memo.",
+    "skillsPracticed": [
+      {
+        "skillId": "exploratory-data-analysis",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "ab-testing",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "statistics",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "data-visualization",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "storytelling-data",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "sql-analytics",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "excel-spreadsheets",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "bi-dashboards",
+        "targetLevel": 3
+      }
+    ],
+    "prerequisites": [
+      "sql"
+    ],
+    "estimatedHours": 14,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "Notebook/SQL script with reproducible queries",
+      "Executive KPI dashboard summary"
+    ],
+    "acceptanceChecklist": [
+      "Defines primary and guardrail metrics before computing p-values",
+      "Reports confidence intervals alongside effect sizes",
+      "Visualizations include clear axes, units, and legends"
+    ]
+  },
+  {
+    "id": "proj-elt-warehouse-pipeline",
+    "title": "Orchestrated ELT Pipeline & Star Schema Mart",
+    "brief": "Build an idempotent ingestion pipeline transforming raw CSV/JSON records into a star-schema warehouse mart with automated data quality checks.",
+    "skillsPracticed": [
+      {
+        "skillId": "etl-elt",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "data-modeling",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "data-warehousing",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "dbt",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "apache-airflow",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "data-quality",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "sql",
+        "targetLevel": 3
+      }
+    ],
+    "prerequisites": [
+      "python",
+      "sql"
+    ],
+    "estimatedHours": 18,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "Reproducible ELT DAG/script",
+      "Star-schema ERD and quality test suite"
+    ],
+    "acceptanceChecklist": [
+      "Re-running the pipeline for the same date produces zero duplicate rows",
+      "Null, uniqueness, and referential tests run automatically after load"
+    ]
+  },
+  {
+    "id": "proj-mlops-serving-platform",
+    "title": "Reproducible MLOps Training & Serving Pipeline",
+    "brief": "Containerize a model training + evaluation pipeline with MLflow/DVC tracking, FastAPI serving, CI checks, Kubernetes manifests, and drift metrics.",
+    "skillsPracticed": [
+      {
+        "skillId": "mlops-basics",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "mlflow",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "dvc",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "data-drift-monitoring",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "kubernetes",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "docker",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "ci-cd",
+        "targetLevel": 3
+      }
+    ],
+    "prerequisites": [
+      "python",
+      "docker",
+      "git"
+    ],
+    "estimatedHours": 20,
+    "difficulty": "advanced",
+    "deliverables": [
+      "Dockerfile + Kubernetes Deployment/Service YAML",
+      "Logged metrics and latency report"
+    ],
+    "acceptanceChecklist": [
+      "Model artifacts and dataset versions are linked to a Git commit",
+      "Service exposes /health and /ready probes with structured JSON logs"
+    ]
+  },
+  {
+    "id": "proj-k8s-terraform-stack",
+    "title": "Terraform + Kubernetes Observability Lab",
+    "brief": "Provision a local or sandbox cluster declaratively with Terraform, deploy a containerized API with health probes, and wire Prometheus/Grafana dashboards.",
+    "skillsPracticed": [
+      {
+        "skillId": "terraform",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "kubernetes",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "linux",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "docker",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "ci-cd",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "observability",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "grafana",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "aws",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "gcp",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "azure",
+        "targetLevel": 3
+      }
+    ],
+    "prerequisites": [
+      "linux",
+      "docker",
+      "git"
+    ],
+    "estimatedHours": 20,
+    "difficulty": "advanced",
+    "deliverables": [
+      "Terraform modules and variable templates",
+      "Cluster deployment + SLO alert rules"
+    ],
+    "acceptanceChecklist": [
+      "Zero hardcoded credentials in IaC manifests",
+      "Dashboards display latency percentiles, error rate, and memory usage"
+    ]
+  },
+  {
+    "id": "proj-security-hardening-audit",
+    "title": "Web & Cloud Security Hardening Audit",
+    "brief": "Perform a threat model on a multi-service web app, enforce least-privilege IAM, TLS/hashing checks, non-root containers, and CI SAST/dependency scans.",
+    "skillsPracticed": [
+      {
+        "skillId": "web-security",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "authentication",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "iam-least-privilege",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "computer-networking",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "tls-cryptography",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "threat-modeling",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "sast-dast",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "secrets-management",
+        "targetLevel": 3
+      },
+      {
+        "skillId": "container-security",
+        "targetLevel": 2
+      },
+      {
+        "skillId": "privacy-engineering",
+        "targetLevel": 2
+      }
+    ],
+    "prerequisites": [
+      "rest-apis",
+      "linux"
+    ],
+    "estimatedHours": 16,
+    "difficulty": "intermediate",
+    "deliverables": [
+      "STRIDE threat model document",
+      "CI security scan config and hardened Dockerfile"
+    ],
+    "acceptanceChecklist": [
+      "No secrets exist in repository history or logs",
+      "Container runs as non-root with pinned dependency versions",
+      "Documented consent, data export, and deletion flows"
+    ]
+  }
+]

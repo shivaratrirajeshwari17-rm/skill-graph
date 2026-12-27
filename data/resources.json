@@ -1,0 +1,912 @@
+[
+  {
+    "id": "res-python-tutorial",
+    "title": "The Python Tutorial",
+    "provider": "Python Software Foundation",
+    "url": "https://docs.python.org/3/tutorial/",
+    "type": "documentation",
+    "skillIds": [
+      "python"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 12,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-python-howto-testing",
+    "title": "pytest Getting Started Guide",
+    "provider": "pytest",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html",
+    "type": "guide",
+    "skillIds": [
+      "automated-testing",
+      "python"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 4,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-mdn-html",
+    "title": "HTML: HyperText Markup Language",
+    "provider": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "type": "documentation",
+    "skillIds": [
+      "html"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-mdn-css",
+    "title": "CSS: Cascading Style Sheets",
+    "provider": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "type": "documentation",
+    "skillIds": [
+      "css",
+      "responsive-design"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 12,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-mdn-js-guide",
+    "title": "JavaScript Guide",
+    "provider": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    "type": "guide",
+    "skillIds": [
+      "javascript"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 16,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-ts-handbook",
+    "title": "The TypeScript Handbook",
+    "provider": "TypeScript (Microsoft)",
+    "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+    "type": "documentation",
+    "skillIds": [
+      "typescript"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-mdn-accessibility",
+    "title": "Accessibility Learning Area",
+    "provider": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility",
+    "type": "guide",
+    "skillIds": [
+      "web-accessibility"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-mdn-http",
+    "title": "HTTP Overview & Guides",
+    "provider": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+    "type": "documentation",
+    "skillIds": [
+      "rest-apis",
+      "web-security"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 8,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-react-learn",
+    "title": "Quick Start \u2014 React Documentation",
+    "provider": "React",
+    "url": "https://react.dev/learn",
+    "type": "guide",
+    "skillIds": [
+      "react",
+      "state-management"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 12,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-vue-guide",
+    "title": "Vue.js Introduction Guide",
+    "provider": "Vue.js",
+    "url": "https://vuejs.org/guide/introduction.html",
+    "type": "guide",
+    "skillIds": [
+      "vue"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-angular-docs",
+    "title": "Angular Tutorials & Essentials",
+    "provider": "Angular",
+    "url": "https://angular.dev/tutorials/learn-angular",
+    "type": "interactive",
+    "skillIds": [
+      "angular"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-tailwind-docs",
+    "title": "Tailwind CSS Documentation",
+    "provider": "Tailwind Labs",
+    "url": "https://tailwindcss.com/docs/styling-with-utility-classes",
+    "type": "documentation",
+    "skillIds": [
+      "tailwind-css"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 4,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-nextjs-docs",
+    "title": "Next.js Documentation",
+    "provider": "Vercel",
+    "url": "https://nextjs.org/docs",
+    "type": "documentation",
+    "skillIds": [
+      "nextjs"
+    ],
+    "fromLevel": 1,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-webdev-vitals",
+    "title": "Web Vitals Overview",
+    "provider": "web.dev (Google)",
+    "url": "https://web.dev/articles/vitals",
+    "type": "guide",
+    "skillIds": [
+      "web-performance"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 4,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-playwright-intro",
+    "title": "Playwright Getting Started",
+    "provider": "Playwright (Microsoft)",
+    "url": "https://playwright.dev/docs/intro",
+    "type": "guide",
+    "skillIds": [
+      "frontend-testing",
+      "automated-testing"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 5,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-vitest-guide",
+    "title": "Vitest Guide",
+    "provider": "Vitest",
+    "url": "https://vitest.dev/guide/",
+    "type": "documentation",
+    "skillIds": [
+      "automated-testing",
+      "frontend-testing"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 4,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-nodejs-learn",
+    "title": "Node.js Learn Getting Started",
+    "provider": "Node.js Foundation",
+    "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+    "type": "guide",
+    "skillIds": [
+      "nodejs"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-express-guide",
+    "title": "Express Routing & Middleware Guide",
+    "provider": "Express.js",
+    "url": "https://expressjs.com/en/guide/routing.html",
+    "type": "documentation",
+    "skillIds": [
+      "express",
+      "rest-apis"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-fastapi-tutorial",
+    "title": "FastAPI Tutorial \u2014 User Guide",
+    "provider": "FastAPI",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "type": "guide",
+    "skillIds": [
+      "fastapi",
+      "rest-apis",
+      "python"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-spring-guides",
+    "title": "Building a RESTful Web Service",
+    "provider": "Spring",
+    "url": "https://spring.io/guides/gs/rest-service",
+    "type": "guide",
+    "skillIds": [
+      "spring-boot",
+      "java"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 4,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-go-tour",
+    "title": "A Tour of Go",
+    "provider": "Go Project",
+    "url": "https://go.dev/tour/welcome/1",
+    "type": "interactive",
+    "skillIds": [
+      "go"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 8,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-owasp-cheatsheets",
+    "title": "OWASP Cheat Sheet Series",
+    "provider": "OWASP",
+    "url": "https://cheatsheetseries.owasp.org/",
+    "type": "guide",
+    "skillIds": [
+      "authentication",
+      "web-security"
+    ],
+    "fromLevel": 1,
+    "toLevel": 3,
+    "estimatedHours": 8,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-postgres-tutorial",
+    "title": "PostgreSQL Documentation: The SQL Language",
+    "provider": "PostgreSQL Global Development Group",
+    "url": "https://www.postgresql.org/docs/current/tutorial.html",
+    "type": "documentation",
+    "skillIds": [
+      "sql",
+      "postgresql"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 12,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-mongodb-docs",
+    "title": "MongoDB Manual",
+    "provider": "MongoDB",
+    "url": "https://www.mongodb.com/docs/manual/",
+    "type": "documentation",
+    "skillIds": [
+      "mongodb"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 8,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-redis-docs",
+    "title": "Redis Documentation",
+    "provider": "Redis",
+    "url": "https://redis.io/docs/latest/",
+    "type": "documentation",
+    "skillIds": [
+      "caching"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 5,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-git-book",
+    "title": "Pro Git Book",
+    "provider": "Git Project",
+    "url": "https://git-scm.com/book/en/v2",
+    "type": "book",
+    "skillIds": [
+      "git"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-docker-get-started",
+    "title": "Docker Get Started Guide",
+    "provider": "Docker",
+    "url": "https://docs.docker.com/get-started/",
+    "type": "guide",
+    "skillIds": [
+      "docker",
+      "mlops-basics"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-github-actions-docs",
+    "title": "GitHub Actions Documentation",
+    "provider": "GitHub",
+    "url": "https://docs.github.com/en/actions",
+    "type": "documentation",
+    "skillIds": [
+      "ci-cd"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 5,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-numpy-quickstart",
+    "title": "NumPy Quickstart",
+    "provider": "NumPy",
+    "url": "https://numpy.org/doc/stable/user/quickstart.html",
+    "type": "guide",
+    "skillIds": [
+      "numpy",
+      "linear-algebra"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-pandas-10min",
+    "title": "10 Minutes to pandas & User Guide",
+    "provider": "pandas",
+    "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+    "type": "guide",
+    "skillIds": [
+      "pandas",
+      "data-preprocessing"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-sklearn-user-guide",
+    "title": "scikit-learn User Guide",
+    "provider": "scikit-learn",
+    "url": "https://scikit-learn.org/stable/user_guide.html",
+    "type": "documentation",
+    "skillIds": [
+      "scikit-learn",
+      "machine-learning",
+      "data-preprocessing",
+      "model-evaluation"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 18,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-sklearn-cv",
+    "title": "Cross-Validation: Evaluating Estimator Performance",
+    "provider": "scikit-learn",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "type": "guide",
+    "skillIds": [
+      "model-evaluation",
+      "statistics"
+    ],
+    "fromLevel": 1,
+    "toLevel": 3,
+    "estimatedHours": 5,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-google-mlcc",
+    "title": "Machine Learning Crash Course",
+    "provider": "Google Developers",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "type": "course",
+    "skillIds": [
+      "machine-learning",
+      "deep-learning",
+      "statistics"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 15,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-pytorch-tutorials",
+    "title": "PyTorch Tutorials \u2014 Learn the Basics",
+    "provider": "PyTorch",
+    "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+    "type": "guide",
+    "skillIds": [
+      "pytorch",
+      "deep-learning"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-tensorflow-tutorials",
+    "title": "TensorFlow Tutorials",
+    "provider": "TensorFlow",
+    "url": "https://www.tensorflow.org/tutorials",
+    "type": "guide",
+    "skillIds": [
+      "tensorflow",
+      "deep-learning"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-spacy-101",
+    "title": "spaCy 101: Everything You Need to Know",
+    "provider": "Explosion (spaCy)",
+    "url": "https://spacy.io/usage/spacy-101",
+    "type": "guide",
+    "skillIds": [
+      "nlp"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 5,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-sbert-docs",
+    "title": "Sentence Transformers Documentation",
+    "provider": "UKP Lab / Hugging Face",
+    "url": "https://www.sbert.net/docs/quickstart.html",
+    "type": "documentation",
+    "skillIds": [
+      "transformers-embeddings",
+      "nlp"
+    ],
+    "fromLevel": 1,
+    "toLevel": 3,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-nestjs-docs",
+    "title": "NestJS Documentation",
+    "provider": "NestJS",
+    "url": "https://docs.nestjs.com/",
+    "type": "documentation",
+    "skillIds": [
+      "nestjs"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 8,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-flask-docs",
+    "title": "Flask Quickstart Documentation",
+    "provider": "Pallets",
+    "url": "https://flask.palletsprojects.com/en/stable/quickstart/",
+    "type": "documentation",
+    "skillIds": [
+      "flask"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 4,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-k8s-basics",
+    "title": "Learn Kubernetes Basics",
+    "provider": "Kubernetes (CNCF)",
+    "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+    "type": "guide",
+    "skillIds": [
+      "kubernetes"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-terraform-docs",
+    "title": "Terraform Documentation",
+    "provider": "HashiCorp",
+    "url": "https://developer.hashicorp.com/terraform/docs",
+    "type": "documentation",
+    "skillIds": [
+      "terraform"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 8,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-aws-docs",
+    "title": "AWS Documentation",
+    "provider": "Amazon Web Services",
+    "url": "https://docs.aws.amazon.com/",
+    "type": "documentation",
+    "skillIds": [
+      "aws"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 12,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-gcp-docs",
+    "title": "Google Cloud Documentation",
+    "provider": "Google Cloud",
+    "url": "https://cloud.google.com/docs",
+    "type": "documentation",
+    "skillIds": [
+      "gcp"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-azure-docs",
+    "title": "Microsoft Azure Documentation",
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/azure/",
+    "type": "documentation",
+    "skillIds": [
+      "azure"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-airflow-docs",
+    "title": "Apache Airflow Documentation",
+    "provider": "Apache Software Foundation",
+    "url": "https://airflow.apache.org/docs/",
+    "type": "documentation",
+    "skillIds": [
+      "apache-airflow",
+      "etl-elt"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 8,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-dbt-docs",
+    "title": "dbt Documentation",
+    "provider": "dbt Labs",
+    "url": "https://docs.getdbt.com/docs/introduction",
+    "type": "guide",
+    "skillIds": [
+      "dbt",
+      "data-modeling",
+      "data-warehousing"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 8,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-spark-docs",
+    "title": "Apache Spark Documentation",
+    "provider": "Apache Software Foundation",
+    "url": "https://spark.apache.org/docs/latest/",
+    "type": "documentation",
+    "skillIds": [
+      "apache-spark",
+      "distributed-data"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 10,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-mlflow-docs",
+    "title": "MLflow Documentation",
+    "provider": "MLflow",
+    "url": "https://mlflow.org/docs/latest/index.html",
+    "type": "documentation",
+    "skillIds": [
+      "mlflow",
+      "mlops-basics"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 5,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-matplotlib-tutorials",
+    "title": "Matplotlib Tutorials",
+    "provider": "Matplotlib",
+    "url": "https://matplotlib.org/stable/tutorials/index.html",
+    "type": "guide",
+    "skillIds": [
+      "data-visualization",
+      "exploratory-data-analysis"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-postgres-window",
+    "title": "PostgreSQL Window Functions Tutorial",
+    "provider": "PostgreSQL Global Development Group",
+    "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+    "type": "documentation",
+    "skillIds": [
+      "sql-analytics",
+      "sql"
+    ],
+    "fromLevel": 1,
+    "toLevel": 3,
+    "estimatedHours": 4,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-grafana-docs",
+    "title": "Grafana Documentation",
+    "provider": "Grafana Labs",
+    "url": "https://grafana.com/docs/grafana/latest/",
+    "type": "documentation",
+    "skillIds": [
+      "grafana",
+      "observability"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 5,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-linux-foundation-cli",
+    "title": "GNU Bash Reference Manual",
+    "provider": "GNU Project",
+    "url": "https://www.gnu.org/software/bash/manual/",
+    "type": "documentation",
+    "skillIds": [
+      "linux"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 8,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-mdn-security",
+    "title": "MDN Web Security Guide",
+    "provider": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Security",
+    "type": "guide",
+    "skillIds": [
+      "web-security",
+      "tls-cryptography",
+      "iam-least-privilege",
+      "computer-networking"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-owasp-top10",
+    "title": "OWASP Top Ten Web Security Risks",
+    "provider": "OWASP",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "type": "guide",
+    "skillIds": [
+      "web-security",
+      "threat-modeling",
+      "sast-dast"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 5,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-nginx-docs",
+    "title": "nginx Documentation",
+    "provider": "nginx",
+    "url": "https://nginx.org/en/docs/",
+    "type": "documentation",
+    "skillIds": [
+      "nginx-reverse-proxy",
+      "computer-networking"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 4,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-rust-book",
+    "title": "The Rust Programming Language",
+    "provider": "Rust Project",
+    "url": "https://doc.rust-lang.org/book/",
+    "type": "book",
+    "skillIds": [
+      "rust"
+    ],
+    "fromLevel": 0,
+    "toLevel": 3,
+    "estimatedHours": 20,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-xgboost-docs",
+    "title": "XGBoost Documentation",
+    "provider": "DMLC",
+    "url": "https://xgboost.readthedocs.io/en/stable/",
+    "type": "documentation",
+    "skillIds": [
+      "xgboost-lightgbm",
+      "machine-learning"
+    ],
+    "fromLevel": 1,
+    "toLevel": 3,
+    "estimatedHours": 6,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "res-dvc-docs",
+    "title": "DVC Documentation",
+    "provider": "Iterative (DVC)",
+    "url": "https://dvc.org/doc",
+    "type": "documentation",
+    "skillIds": [
+      "dvc",
+      "mlops-basics"
+    ],
+    "fromLevel": 0,
+    "toLevel": 2,
+    "estimatedHours": 4,
+    "cost": "free",
+    "lastVerified": "2026-12-27"
+  }
+]
