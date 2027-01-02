@@ -22,13 +22,13 @@ AI_ROOT = REPO_ROOT / "ai-service"
 if str(AI_ROOT) not in sys.path:
     sys.path.insert(0, str(AI_ROOT))
 
-from app.core.dataset import load_dataset  # noqa: E402
-from app.extraction.extractor import SkillExtractor  # noqa: E402
-from app.matching.scorer import analyze_role  # noqa: E402
-from app.parsing.pdf_parser import parse_pdf_bytes  # noqa: E402
-from app.recommend.engine import recommend_careers  # noqa: E402
-from app.roadmap.planner import build_roadmap  # noqa: E402
-from app.schemas import (  # noqa: E402
+from app.core.dataset import load_dataset
+from app.extraction.extractor import SkillExtractor
+from app.matching.scorer import analyze_role
+from app.parsing.pdf_parser import parse_pdf_bytes
+from app.recommend.engine import recommend_careers
+from app.roadmap.planner import build_roadmap
+from app.schemas import (
     CareerRecommendationsRequest,
     ConfirmedSkillInput,
     ProfileEducationInput,
@@ -166,7 +166,7 @@ def _pct(values_ms: list[float], p: float) -> float:
     if not values_ms:
         return 0.0
     ordered = sorted(values_ms)
-    idx = min(len(ordered) - 1, int(round((p / 100.0) * (len(ordered) - 1))))
+    idx = min(len(ordered) - 1, round((p / 100.0) * (len(ordered) - 1)))
     return round(ordered[idx], 2)
 
 
@@ -174,7 +174,7 @@ def main() -> None:
     dataset = load_dataset(DATA_DIR)
     extractor = SkillExtractor(dataset=dataset)
     # Warm up real sentence-transformer encoder
-    _ = extractor._ensure_skill_embeddings()  # noqa: SLF001
+    _ = extractor._ensure_skill_embeddings()
 
     profiles = _build_40_profiles()
     PROFILES_DIR.mkdir(parents=True, exist_ok=True)
@@ -273,7 +273,7 @@ def main() -> None:
     for role in dataset.roles:
         prev_score = -1.0
         target_skill = role.skills[0].skill_id
-        for lvl in range(0, 5):
+        for lvl in range(5):
             sc = analyze_role(
                 role,
                 [ConfirmedSkillInput(skillId=target_skill, level=lvl, evidenceFactor=0.8)],
@@ -352,11 +352,17 @@ def main() -> None:
     md = [
         "# Full System Evaluation Report (Phase 9)",
         "",
-        f"> **Label Status:** `{report['labelStatus']}` — 40 synthetic profiles across all 10 roles.",
+        (
+            f"> **Label Status:** `{report['labelStatus']}` — "
+            "40 synthetic profiles across all 10 roles."
+        ),
         "",
-        f"- **Dataset version:** `{report['datasetVersion']}` "
-        f"({report['counts']['skills']} skills, {report['counts']['roles']} roles, "
-        f"{report['counts']['resources']} verified resources, {report['counts']['projects']} projects)",
+        (
+            f"- **Dataset version:** `{report['datasetVersion']}` "
+            f"({report['counts']['skills']} skills, {report['counts']['roles']} roles, "
+            f"{report['counts']['resources']} verified resources, "
+            f"{report['counts']['projects']} projects)"
+        ),
         f"- **Peak RSS memory (Python + spaCy + `all-MiniLM-L6-v2`):** **`{peak_rss_mb} MB`**",
         "",
         "## 1. Career Ranking & Weight Sensitivity (40 Profiles, 10 Roles)",
@@ -391,9 +397,11 @@ def main() -> None:
             f"| `build_roadmap` | {report['performance']['roadmapMs']['p50']} | {report['performance']['roadmapMs']['p95']} |",
             f"| `parse_and_extract` (real PDF + embeddings) | {report['performance']['parseAndExtractPdfMs']['p50']} | {report['performance']['parseAndExtractPdfMs']['p95']} |",
             "",
-            f"**Measured Peak RSS:** **`{peak_rss_mb} MB`** — important for host selection: "
-            "free 512 MB containers will OOM on PyTorch + SentenceTransformers; choose a host with "
-            "at least **1–2 GB RAM headroom**.",
+            (
+                f"**Measured Peak RSS:** **`{peak_rss_mb} MB`** — important for host selection: "
+                "free 512 MB containers will OOM on PyTorch + SentenceTransformers; choose a host with "
+                "at least **1–2 GB RAM headroom**."
+            ),
             "",
         ]
     )

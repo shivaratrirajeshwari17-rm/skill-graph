@@ -3,7 +3,8 @@ FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    PIP_NO_CACHE_DIR=1
+    PIP_NO_CACHE_DIR=1 \
+    HF_HOME=/opt/huggingface
 
 WORKDIR /app
 
@@ -16,7 +17,8 @@ RUN pip install --upgrade pip \
 COPY ai-service/app ./app
 COPY data ./data
 
-RUN useradd --create-home --shell /usr/sbin/nologin appuser && chown -R appuser:appuser /app
+RUN useradd --create-home --shell /usr/sbin/nologin appuser \
+    && chown -R appuser:appuser /app /opt/huggingface
 USER appuser
 
 EXPOSE 8000

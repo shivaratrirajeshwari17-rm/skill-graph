@@ -22,10 +22,10 @@ AI_ROOT = REPO_ROOT / "ai-service"
 if str(AI_ROOT) not in sys.path:
     sys.path.insert(0, str(AI_ROOT))
 
-from app.config import ExtractionConfig  # noqa: E402
-from app.core.dataset import load_dataset  # noqa: E402
-from app.extraction.extractor import SkillExtractor, _truncate  # noqa: E402
-from app.parsing.pdf_parser import ParsedResume, detect_section_heading, parse_pdf_bytes  # noqa: E402
+from app.config import ExtractionConfig
+from app.core.dataset import load_dataset
+from app.extraction.extractor import SkillExtractor, _truncate
+from app.parsing.pdf_parser import ParsedResume, detect_section_heading, parse_pdf_bytes
 
 DATA_DIR = REPO_ROOT / "data"
 EVAL_DIR = REPO_ROOT / "evaluation"
@@ -81,7 +81,7 @@ def _precompute_semantic_matrix(
     parsed_resumes: dict[str, ParsedResume],
 ) -> dict[str, list[tuple[Any, np.ndarray]]]:
     """Encode every resume line once with real all-MiniLM-L6-v2 so threshold sweeps stay fast."""
-    skill_vecs = extractor._ensure_skill_embeddings()  # noqa: SLF001
+    skill_vecs = extractor._ensure_skill_embeddings()
     cache: dict[str, list[tuple[Any, np.ndarray]]] = {}
     for rid, parsed in parsed_resumes.items():
         # Reuse extractor's own non-negated/substantive lines
@@ -122,7 +122,7 @@ def _eval_split(
     traps_leaked = 0
     error_examples: list[dict[str, Any]] = []
 
-    skill_ids_order = extractor._skill_ids_order  # noqa: SLF001
+    skill_ids_order = extractor._skill_ids_order
     orig_cfg = extractor.config
     extractor.config = ExtractionConfig(
         suggested_similarity_threshold=threshold,
@@ -282,14 +282,18 @@ def _render_markdown(report: dict[str, Any]) -> str:
     lines = [
         "# Extraction Evaluation & Threshold Tuning Report",
         "",
-        f"> **Label Status:** `{report['labelStatus']}` — Synthetic resumes drafted by engineering; "
-        "final ground-truth sign-off by the project owner is required before treating test-set "
-        "numbers as reviewed benchmarks.",
+        (
+            f"> **Label Status:** `{report['labelStatus']}` — Synthetic resumes drafted by engineering; "
+            "final ground-truth sign-off by the project owner is required before treating test-set "
+            "numbers as reviewed benchmarks."
+        ),
         "",
         f"- **Dataset version:** `{report['datasetVersion']}`",
-        f"- **Model:** `spacy:en_core_web_sm` + `all-MiniLM-L6-v2` (CPU)",
-        f"- **Corpus:** {report['corpus']['total']} synthetic PDFs "
-        f"({report['corpus']['dev']} dev / {report['corpus']['test']} test)",
+        "- **Model:** `spacy:en_core_web_sm` + `all-MiniLM-L6-v2` (CPU)",
+        (
+            f"- **Corpus:** {report['corpus']['total']} synthetic PDFs "
+            f"({report['corpus']['dev']} dev / {report['corpus']['test']} test)"
+        ),
         f"- **Selected similarity threshold (tuned on dev only):** **`{dev_sel}`**",
         f"- **Runtime:** {report['elapsedSeconds']:.2f}s",
         "",
@@ -388,13 +392,19 @@ def _render_markdown(report: dict[str, Any]) -> str:
             "",
             "## 7. Limitations",
             "",
-            "- Resumes in this corpus are **synthetic** and clean text-based PDFs; real-world "
-            "resumes with multi-page tables, custom icons, or inconsistent fonts will produce "
-            "more parsing noise.",
-            "- Ground-truth labels are currently **drafts awaiting human review**; adjusting "
-            "labels (especially for ambiguous paraphrased lines) may shift reported F1.",
-            "- Semantic suggestions use cosine similarity over short lines; raising the threshold "
-            "improves precision at the cost of recalling loosely paraphrased competencies.",
+            (
+                "- Resumes in this corpus are **synthetic** and clean text-based PDFs; real-world "
+                "resumes with multi-page tables, custom icons, or inconsistent fonts will produce "
+                "more parsing noise."
+            ),
+            (
+                "- Ground-truth labels are currently **drafts awaiting human review**; adjusting "
+                "labels (especially for ambiguous paraphrased lines) may shift reported F1."
+            ),
+            (
+                "- Semantic suggestions use cosine similarity over short lines; raising the threshold "
+                "improves precision at the cost of recalling loosely paraphrased competencies."
+            ),
             "",
         ]
     )

@@ -32,7 +32,8 @@ In Phase 9 we measured **`661.7 MB` Peak RSS** for FastAPI + `spacy` (`en_core_w
    ```
 
 ### 2. FastAPI AI Service (Docker, >=1–2 GB RAM)
-- Build with [`ai-service/Dockerfile`](../ai-service/Dockerfile) (CPU-only PyTorch + build-time model pre-download of `en_core_web_sm` and `all-MiniLM-L6-v2`, running as non-root `appuser`).
+- Build with [`ai-service/Dockerfile`](../ai-service/Dockerfile) (CPU-only PyTorch + build-time model pre-download of `en_core_web_sm` and `all-MiniLM-L6-v2` into `/opt/huggingface`; the cache remains readable by non-root `appuser`).
+- The root [`.dockerignore`](../.dockerignore) excludes local virtual environments, `node_modules`, and evaluation assets from the AI build context while retaining the complete `data/` inference dataset. `server/.dockerignore` keeps the API image context limited to runtime inputs.
 - Set environment variables: `AI_ENV=production`, `INTERNAL_SERVICE_KEY=<long-random-secret>`, `DATASET_PATH=/app/data`, `LOG_LEVEL=INFO`.
 - Verify `GET /health` and `GET /ready`.
 
